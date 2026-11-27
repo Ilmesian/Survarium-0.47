@@ -1,0 +1,1548 @@
+[16:48:13.989] equipment (profile 1): slot 2 = id 31 x1, slot 4 = id 45 x1, slot 7 = id 106 x1, slot 8 = id 50 x60
+[16:48:13.989] warehouse (0x89): 822 item(s): id 3 x1, id 5 x10000 stack, id 7 x10000 stack, id 9 x1, id 12 x1, id 13 x1, id 14 x1, id 15 x1, id 16 x1, id 17 x1, id 18 x1, id 19 x1, id 20 x10000 stack, id 22 x10000 stack, id 24 x1, id 25 x1, id 27 x1, id 28 x1, id 29 x1, id 31 x1, id 32 x1, id 33 x1, id 34 x1, id 35 x1, id 36 x1, id 37 x1, id 38 x1, id 39 x1, id 40 x1, id 41 x1, id 42 x1, id 43 x1, id 44 x1, id 45 x1, id 46 x1, id 47 x1, id 48 x1, id 49 x1, id 50 x10000 stack, id 51 x10000 stack
+[16:48:13.991] [MAPS] loaded 304 usable maps from C:\Users\23746\OneDrive\Рабочий стол\server\magic_list.json; Play rotates through the full list
+[16:48:13.991] [GAME] match server on 127.0.0.1:65002; Play -> all catalog maps; weapon context action -> shooting_range
+[16:48:14.007] generated new RSA-1024 key -> probe_key.pem
+[16:48:14.007] UDP connreset protection: on
+[16:48:14.018] [MATCH PROFILE] player=Player mode=all overlay=[(7, 106, 1, 80), (8, 50, 60, 39), (2, 31, 1, 20), (4, 45, 1, 34)]
+[16:48:14.019] [MATCH] solo mode: Play sends lobby 0x83 sub 0x5B (kind 1, 15 bot(s)); the client runs the match, no match server, no observer, no snapshot
+[16:48:14.019] [MATCH] solo maps: 304 (filter 'none'), a random one on every Play
+[16:48:14.019] probe ready: TCP 127.0.0.1:65000  UDP 127.0.0.1:65001  stage=2  init messages=22
+[16:48:14.019] start the client with: -server=127.0.0.1:65000 -account_name=test -account_password=test -silent_login_client
+[16:48:20.240] === [TCP] connection from ('127.0.0.1', 53503) ===
+[16:48:20.241] [TCP] frame #0 size=407
+    0000  01 01 04 74 65 73 74 06 30 2e 34 37 62 32 02 72  ...test.0.47b2.r
+    0010  31 00 00 00 00 07 81 c9 bc ff 0b 00 00 00 74 01  1.............t.
+    0020  ff 74 01 4d 49 49 42 43 67 4b 43 41 51 45 41 75  .t.MIIBCgKCAQEAu
+    0030  58 6c 64 59 6e 73 44 6b 4b 43 6e 71 70 76 2f 4e  XldYnsDkKCnqpv/N
+    0040  6d 43 49 37 52 65 6d 59 55 6c 71 7a 75 45 48 35  mCI7RemYUlqzuEH5
+    0050  4f 58 76 4e 2b 2f 77 74 72 33 2b 66 77 2b 30 6a  OXvN+/wtr3+fw+0j
+    0060  6f 62 51 0d 0a 77 4b 41 52 53 48 76 61 6b 70 71  obQ..wKARSHvakpq
+    0070  54 47 78 34 33 6a 66 37 6a 31 49 62 6d 75 32 67  TGx43jf7j1Ibmu2g
+    0080  42 73 7a 2f 61 62 38 41 35 6a 4b 6e 59 47 4e 70  Bsz/ab8A5jKnYGNp
+    0090  66 67 51 5a 49 43 67 61 78 57 61 41 75 45 45 72  fgQZICgaxWaAuEEr
+    00a0  43 57 30 79 6b 0d 0a 6a 35 31 7a 34 4d 4b 37 49  CW0yk..j51z4MK7I
+    00b0  56 48 47 4a 51 66 6d 50 74 6e 2f 73 67 75 44 4b  VHGJQfmPtn/sguDK
+    00c0  47 36 2b 48 33 2f 55 37 4b 37 73 6a 5a 5a 53 6d  G6+H3/U7K7sjZZSm
+    00d0  68 64 64 63 32 2b 2b 35 30 32 2f 4f 71 30 46 72  hddc2++502/Oq0Fr
+    00e0  42 79 34 58 6b 45 76 0d 0a 64 38 6c 6d 4f 76 4b  By4XkEv..d8lmOvK
+    00f0  51 75 39 32 55 57 45 50 4c 31 46 49 44 64 4a 45  Qu92UWEPL1FIDdJE
+    0100  43 74 59 59 6f 38 48 55 41 78 30 4d 4b 32 62 77  CtYYo8HUAx0MK2bw
+    0110  74 6f 46 39 73 47 4f 79 64 4c 6a 33 36 62 6b 43  toF9sGOydLj36bkC
+    0120  56 6d 71 55 39 45 50 5a 47 0d 0a 70 6f 36 42 55  VmqU9EPZG..po6BU
+    0130  50 72 36 73 35 64 2f 35 4e 4b 7a 6c 4f 44 78 4b  Pr6s5d/5NKzlODxK
+    0140  67 59 33 6a 31 4c 76 41 33 79 53 70 55 54 69 42  gY3j1LvA3ySpUTiB
+    0150  41 66 4b 51 39 6d 37 57 59 62 71 6e 2f 2b 53 74  AfKQ9m7WYbqn/+St
+    0160  4f 6a 6b 47 62 45 56 79 47 47 6a 0d 0a 32 64 6a  OjkGbEVyGGj..2dj
+    0170  70 4b 75 66 52 76 34 4c 76 32 77 62 59 46 51 76  pKufRv4Lv2wbYFQv
+    0180  63 2b 34 59 49 68 36 5a 34 53 55 58 53 32 77 49  c+4YIh6Z4SUXS2wI
+    0190  44 41 51 41 42 0d 0a                             DAQAB..
+[16:48:20.241]   hello: login='test' client_version='0.47b2' tag='r1' trailing=00 00 00 00 07 81 c9 bc ff 0b 00 00 00 74 01 ff 74 01 4d 49 49 42 43 67 4b 43 41 51 45 41 75 58 6c 64 59 6e 73 44 6b 4b 43 6e 71 70 76 2f 4e 6d 43 49 37 52 65 6d 59 55 6c 71 7a 75 45 48 35 4f 58 76 4e 2b 2f 77 74 72 33 2b 66 77 2b 30 6a 6f 62 51 0d 0a 77 4b 41 52 53 48 76 61 6b 70 71 54 47 78 34 33 6a 66 37 6a 31 49 62 6d 75 32 67 42 73 7a 2f 61 62 38 41 35 6a 4b 6e 59 47 4e 70 66 67 51 5a 49 43 67 61 78 57 61 41 75 45 45 72 43 57 30 79 6b 0d 0a 6a 35 31 7a 34 4d 4b 37 49 56 48 47 4a 51 66 6d 50 74 6e 2f 73 67 75 44 4b 47 36 2b 48 33 2f 55 37 4b 37 73 6a 5a 5a 53 6d 68 64 64 63 32 2b 2b 35 30 32 2f 4f 71 30 46 72 42 79 34 58 6b 45 76 0d 0a 64 38 6c 6d 4f 76 4b 51 75 39 32 55 57 45 50 4c 31 46 49 44 64 4a 45 43 74 59 59 6f 38 48 55 41 78 30 4d 4b 32 62 77 74 6f 46 39 73 47 4f 79 64 4c 6a 33 36 62 6b 43 56 6d 71 55 39 45 50 5a 47 0d 0a 70 6f 36 42 55 50 72 36 73 35 64 2f 35 4e 4b 7a 6c 4f 44 78 4b 67 59 33 6a 31 4c 76 41 33 79 53 70 55 54 69 42 41 66 4b 51 39 6d 37 57 59 62 71 6e 2f 2b 53 74 4f 6a 6b 47 62 45 56 79 47 47 6a 0d 0a 32 64 6a 70 4b 75 66 52 76 34 4c 76 32 77 62 59 46 51 76 63 2b 34 59 49 68 36 5a 34 53 55 58 53 32 77 49 44 41 51 41 42 0d 0a
+[16:48:20.241]   [PLAYER] captured lobby nickname 'test' for 127.0.0.1
+[16:48:20.242]   -> 0x0D request_secure_data (RSA-1024 pubkey, 140 bytes)
+[16:48:21.356] [TCP] frame #1 size=133
+    0000  02 80 00 00 00 50 40 5f a8 64 70 9c 2c d0 84 39  .....P@_.dp.,..9
+    0010  80 27 9e 35 93 a2 cb 28 ab 79 12 fa 11 8c 07 fb  .'.5...(.y......
+    0020  72 0e e8 0c fe 8a 50 ae cc 69 ab 32 30 11 7a 54  r.....P..i.20.zT
+    0030  1a 75 5b d3 4c 1e 5a 5c 28 0f 3a 32 7f 65 02 e8  .u[.L.Z\(.:2.e..
+    0040  72 b3 ca d0 25 a0 17 40 ce f5 48 0d fa ba 6a e9  r...%..@..H...j.
+    0050  4d bc b6 cf 4e 69 15 9b da e0 7a cc 80 2a ed 57  M...Ni....z..*.W
+    0060  77 54 c4 9d c9 fc db 08 23 1c ad 37 9f 20 62 c1  wT......#..7. b.
+    0070  df 4e d2 6f a2 bb 45 d5 96 d6 0d ee c8 7f ef b9  .N.o..E.........
+    0080  e3 8b 9a 68 bb                                   ...h.
+[16:48:21.357]   credentials: decrypted OK (31 bytes): 20-byte value=c9b6e6786437112543c68c08f548dfe12ee13f7f login='test'
+[16:48:21.357]   -> 0x0B sign_in_success lobby=127.0.0.1:65001
+[16:48:21.638] [TCP] client closed after 2 frame(s)
+[16:48:21.638] === [TCP] closed ('127.0.0.1', 53503) ===
+[16:48:23.134] [UDP] #1 from ('127.0.0.1', 54002) len=11
+    0000  00 ff 04 2e 00 01 00 00 00 ff ff                 ...........
+[16:48:23.134]   client_seq=0 client_ack=511 bundled=False term=0x04 first_byte=0x2e payload_len=8
+[16:48:23.645] [UDP] #2 from ('127.0.0.1', 54002) len=33
+    0000  01 00 40 53 01 02 00 00 00 01 00 44 54 00 00 00  ..@S.......DT...
+    0010  00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00  ................
+    0020  00                                               .
+[16:48:23.645]   client_seq=1 client_ack=0 bundled=False term=0x40 first_byte=0x53 payload_len=30
+[16:48:24.147] [UDP] #3 from ('127.0.0.1', 54002) len=4
+    0000  02 01 60 fc                                      ..`.
+[16:48:24.147]   client_seq=2 client_ack=1 bundled=False term=0x60 first_byte=0xfc payload_len=1
+[16:48:24.147]   -> 0x80 connection_successful
+    0000  02 02 00 80 00 00 01 01 00 00 00 00 00 00 00 01  ................
+    0010  00 00 00 00 00 00 00 00 ff ff ff ff              ............
+[16:48:24.655] [UDP] #4 from ('127.0.0.1', 54002) len=286
+    0000  03 02 71 50 02 f6 27 32 36 31 30 30 2e 31 2e 61  ..qP..'26100.1.a
+    0010  6d 64 36 34 66 72 65 2e 67 65 5f 72 65 6c 65 61  md64fre.ge_relea
+    0020  73 65 2e 32 34 30 33 33 31 2d 31 34 33 35 bc 66  se.240331-1435.f
+    0030  00 00 19 04 ff ff 0c 41 75 74 68 65 6e 74 69 63  .......Authentic
+    0040  41 4d 44 2f 41 4d 44 20 52 79 7a 65 6e 20 35 20  AMD/AMD Ryzen 5 
+    0050  35 36 30 30 58 20 36 2d 43 6f 72 65 20 50 72 6f  5600X 6-Core Pro
+    0060  63 65 73 73 6f 72 20 20 20 20 20 20 20 20 20 20  cessor          
+    0070  20 20 20 0b 32 d8 fe ff fb 8b 17 f3 23 c0 20 ff     .2.......#. .
+    0080  fb d3 2f 75 0e 0c ff ff ff ff ff ff ff 00 80 00  ../u............
+    0090  00 80 0c 00 00 01 06 4e 56 49 44 49 41 1e 4e 56  .......NVIDIA.NV
+    00a0  49 44 49 41 20 4e 56 49 44 49 41 20 47 65 46 6f  IDIA NVIDIA GeFo
+    00b0  72 63 65 20 52 54 58 20 34 30 36 30 11 54 65 73  rce RTX 4060.Tes
+    00c0  6c 61 20 43 31 30 36 30 2f 4d 31 30 36 30 77 0c  la C1060/M1060w.
+    00d0  00 00 00 07 72 36 32 31 5f 30 32 fc 1f 00 00 00  ....r621_02.....
+    00e0  00 00 00 35 21 00 00 00 00 00 00 23 0a 00 00 00  ...5!......#....
+    00f0  0c 00 00 ff 75 66 00 00 af 84 0e 00 4f 03 1a 00  ....uf......O...
+    0100  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+    0110  00 00 00 00 00 00 00 01 ff 32 04 02 01 ff        .........2....
+[16:48:24.655]   client_seq=3 client_ack=2 bundled=True term=0x71 first_byte=0x50 payload_len=283
+[16:48:24.655]   ** client request after sign-in: first_byte=0x50 -- inspect this
+[16:48:25.157] [UDP] #5 from ('127.0.0.1', 54002) len=4
+    0000  04 03 78 fc                                      ..x.
+[16:48:25.157]   client_seq=4 client_ack=3 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:25.157]   init sequence scheduled
+[16:48:25.192] [INIT  1/22] op=0x87 uid=0 len=387 fragments=1
+[16:48:25.193]   sent (last datagram):
+    0000  05 04 00 87 00 00 04 74 65 73 74 00 01 00 00 00  .......test.....
+    0010  00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff  ................
+    0020  00 00 00 03 04 00 01 01 00 00 00 09 50 72 6f 66  ............Prof
+    0030  69 6c 65 20 31 94 01 00 00 00 00 01 00 01 00 01  ile 1...........
+    0040  00 02 00 01 00 03 00 3c 00 3f 00 00 00 0d 01 00  .......<.?......
+    0050  03 02 0e 01 00 01 02 0f 01 00 02 02 10 01 00 00  ................
+    0060  02 11 01 00 00 02 12 01 00 00 02 00 00 00 00 00  ................
+    0070  00 00 00 00 00 00 00 00 00 00 00 00 01 02 00 00  ................
+    0080  00 09 50 72 6f 66 69 6c 65 20 32 00 00 00 00 3f  ..Profile 2....?
+    0090  00 00 00 0d 01 00 03 02 0e 01 00 01 02 0f 01 00  ................
+    00a0  02 02 10 01 00 00 02 11 01 00 00 02 12 01 00 00  ................
+    00b0  02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+    00c0  00 00 01 03 00 00 00 09 50 72 6f 66 69 6c 65 20  ........Profile 
+    00d0  33 00 00 00 00 3f 00 00 00 0d 01 00 03 02 0e 01  3....?..........
+    00e0  00 01 02 0f 01 00 02 02 10 01 00 00 02 11 01 00  ................
+    00f0  00 02 12 01 00 00 02 00 00 00 00 00 00 00 00 00  ................
+    ... (134 more bytes)
+[16:48:25.224] [INIT  2/22] op=0x85 uid=1 len=3 fragments=1
+[16:48:25.224]   sent (last datagram):
+    0000  06 04 00 85 01 00                                ......
+[16:48:25.295] [INIT  3/22] op=0x89 uid=2 len=2024 fragments=3
+[16:48:25.296]   sent (last datagram):
+    0000  09 04 00 ff 89 02 02 35 68 70 0a 8e 1f ea 49 89  .......5hp....I.
+    0010  26 98 e0 ae a1 33 eb 58 d5 fc cd 6d 30 22 73 af  &....3.X...m0"s.
+    0020  de c1 81 48 c5 b0 8a dc a0 09 d5 25 fe 6c ff d8  ...H.......%.l..
+    0030  17 98 3b 0b 93 e9 63 ec f2 e7 df ce ee 4e 1b ff  ..;...c......N..
+    0040  ca 9a a4 4c 4b 11 b8 89 22 57 e3 67 c2 f1 4b af  ...LK..."W.g..K.
+    0050  f4 dd 4d 15 86 47 8a 66 11 a9 8e 5f a4 36 1e 6e  ..M..G.f..._.6.n
+    0060  09 31 a5 08 3f c1 d8 bb 51 d7 7c 63 9f 2b 86 3c  .1..?...Q.|c.+.<
+    0070  b1 42 18 af 57 cc f5 62 3e 31 52 49 88 02 d9 db  .B..W..b>1RI....
+    0080  66 01 18 b7 2a 63 ad 1b 98 ac a2 ea 93 6c 47 31  f...*c.......lG1
+    0090  29 21 2b 78 b8 11 01 0c 9e 98 b7 27 35 57 d0 57  )!+x.......'5W.W
+    00a0  e0 64 1c 82 06 de 16 3b a5 95 d0 e3 51 c1 21 a1  .d.....;....Q.!.
+    00b0  9f d7 2f 76 d5 b7 9b 0a 17 65 ca 78 5d 42 a1 6e  ../v.....e.x]B.n
+    00c0  ea 41 cf b7 13 bd 0b 46 01 09 98 be 90 83 4c 52  .A.....F......LR
+    00d0  12 2b 25 f5 e4 ac e1 84 6b 85 46 e8 78 ec 53 25  .+%.....k.F.x.S%
+    00e0  61 80 06 d9 00                                   a....
+[16:48:25.333] [INIT  4/22] op=0x8b uid=3 len=30 fragments=1
+[16:48:25.333]   sent (last datagram):
+    0000  0a 04 00 8b 03 40 42 0f 00 40 42 0f 00 00 00 00  .....@B..@B.....
+    0010  00 40 42 0f 00 00 00 00 00 00 00 00 00 00 00 00  .@B.............
+    0020  00                                               .
+[16:48:25.364] [INIT  5/22] op=0x8f uid=4 len=8 fragments=1
+[16:48:25.364]   sent (last datagram):
+    0000  0b 04 00 8f 04 00 04 74 65 73 74                 .......test
+[16:48:25.396] [INIT  6/22] op=0x9d uid=5 len=14 fragments=1
+[16:48:25.396]   sent (last datagram):
+    0000  0c 04 00 9d 05 01 20 04 00 00 00 00 00 00 01 00  ...... .........
+    0010  00                                               .
+[16:48:25.427] [INIT  7/22] op=0x92 uid=6 len=17 fragments=1
+[16:48:25.428]   sent (last datagram):
+    0000  0d 04 00 92 06 00 00 00 00 00 00 00 00 00 00 00  ................
+    0010  00 00 00 00                                      ....
+[16:48:25.663] [UDP] #6 from ('127.0.0.1', 54002) len=5
+    0000  05 0d ff fc 78                                   ....x
+[16:48:25.663]   client_seq=5 client_ack=13 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:25.691] [INIT  8/22] op=0xb0 uid=7 len=5 fragments=1
+[16:48:25.691]   sent (last datagram):
+    0000  0f 05 00 b0 07 06 00 00                          ........
+[16:48:25.942] [INIT  9/22] op=0xb0 uid=8 len=5 fragments=1
+[16:48:25.942]   sent (last datagram):
+    0000  10 05 00 b0 08 06 00 00                          ........
+[16:48:26.171] [UDP] #7 from ('127.0.0.1', 54002) len=4
+    0000  06 10 78 fc                                      ..x.
+[16:48:26.172]   client_seq=6 client_ack=16 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:26.206] [INIT 10/22] op=0xb0 uid=9 len=5 fragments=1
+[16:48:26.206]   sent (last datagram):
+    0000  12 06 00 b0 09 06 00 00                          ........
+[16:48:26.238] [INIT 11/22] op=0xac uid=10 len=10 fragments=1
+[16:48:26.238]   sent (last datagram):
+    0000  13 06 00 ac 10 0e 00 00 00 00 00 00 00           .............
+[16:48:26.273] [INIT 12/22] op=0x8a uid=10 len=801 fragments=1
+[16:48:26.273]   sent (last datagram):
+    0000  14 06 00 8a 0a 00 00 e0 19 af 03 15 6c 00 32 00  ............l.2.
+    0010  30 18 10 04 80 00 e6 c7 58 38 06 19 f6 ca 2c ee  0.......X8....,.
+    0020  e2 9c 5c d4 79 f1 b7 37 69 c0 6c 9f f5 06 86 84  ..\.y..7i.l.....
+    0030  cd 57 7a f4 73 20 fc 08 76 87 8d 71 f8 a3 b9 80  .Wz.s ..v..q....
+    0040  30 9b 14 17 10 b3 a4 9c e5 8c fa 69 5c 1c 0f 7c  0..........i\..|
+    0050  86 9d 88 6f ee 9f cf fe c9 31 94 82 cd a9 1a 5f  ...o.....1....._
+    0060  6f 88 2a 8f 9f 0e cf cf 44 62 be 45 67 45 14 80  o.*.....Db.EgE..
+    0070  b4 79 29 94 1b 0f 07 e4 46 7f eb f2 d1 5c f8 37  .y).....F....\.7
+    0080  af f1 aa 6b 0b 39 db a6 0b b1 24 63 87 4b fb 2a  ...k.9....$c.K.*
+    0090  5f 2c 05 a3 5f 71 32 d8 32 bb 86 2c 31 e6 34 f6  _,.._q2.2..,1.4.
+    00a0  6c 80 2f 78 9b 26 be 1b 6f 99 25 5a 07 96 f8 64  l./x.&..o.%Z...d
+    00b0  17 b5 8b 55 7f a1 03 e1 70 fc 02 ea 57 62 f9 7f  ...U....p...Wb..
+    00c0  fe 88 bd a9 b0 8d bd fb 88 6c 42 88 86 59 cc 11  .........lB..Y..
+    00d0  b9 1f 48 03 dc 10 73 84 da 98 3a 87 ea 99 b4 4e  ..H...s...:....N
+    00e0  b5 99 98 d5 60 ed 56 47 af 31 cb 37 80 be 5f 49  ....`.VG.1.7.._I
+    00f0  d3 03 15 c2 9b 72 fe 06 ca 5b 2f f3 57 50 5f 81  .....r...[/.WP_.
+    ... (548 more bytes)
+[16:48:26.302] [INIT 13/22] op=0x8d uid=11 len=47 fragments=1
+[16:48:26.302]   sent (last datagram):
+    0000  15 06 00 8d 0b e8 03 00 00 e8 03 00 00 e8 03 00  ................
+    0010  00 00 00 00 00 e8 03 00 00 e8 03 00 00 00 00 80  ................
+    0020  3f 00 00 80 3f 00 00 80 3f 00 00 80 3f 01 00 00  ?...?...?...?...
+    0030  00 00                                            ..
+[16:48:26.334] [INIT 14/22] op=0x96 uid=12 len=3 fragments=1
+[16:48:26.334]   sent (last datagram):
+    0000  16 06 00 96 0c 0f                                ......
+[16:48:26.365] [INIT 15/22] op=0x8e uid=13 len=65 fragments=1
+[16:48:26.365]   sent (last datagram):
+    0000  17 06 00 8e 0d 05 00 00 00 00 00 00 00 00 00 00  ................
+    0010  00 00 01 00 00 00 00 00 00 00 40 7e 05 00 02 00  ..........@~....
+    0020  00 00 00 00 00 00 40 7e 05 00 03 00 00 00 00 00  ......@~........
+    0030  00 00 40 7e 05 00 04 00 00 00 00 00 00 00 40 7e  ..@~..........@~
+    0040  05 00 01 00                                      ....
+[16:48:26.396] [INIT 16/22] op=0x8c uid=14 len=16 fragments=1
+[16:48:26.397]   sent (last datagram):
+    0000  18 06 00 8c 0e 64 00 00 00 00 00 00 00 00 00 00  .....d..........
+    0010  00 00 00                                         ...
+[16:48:26.428] [INIT 17/22] op=0x91 uid=15 len=6 fragments=1
+[16:48:26.428]   sent (last datagram):
+    0000  19 06 00 91 0f 00 00 00 00                       .........
+[16:48:26.459] [INIT 18/22] op=0x94 uid=16 len=16 fragments=1
+[16:48:26.459]   sent (last datagram):
+    0000  1a 06 00 94 10 00 00 00 00 00 00 00 00 00 00 00  ................
+    0010  00 00 00                                         ...
+[16:48:26.529] [INIT 19/22] op=0x89 uid=17 len=2024 fragments=3
+[16:48:26.529]   sent (last datagram):
+    0000  1d 06 00 ff 89 11 02 35 68 70 0a 8e 1f ea 49 89  .......5hp....I.
+    0010  26 98 e0 ae a1 33 eb 58 d5 fc cd 6d 30 22 73 af  &....3.X...m0"s.
+    0020  de c1 81 48 c5 b0 8a dc a0 09 d5 25 fe 6c ff d8  ...H.......%.l..
+    0030  17 98 3b 0b 93 e9 63 ec f2 e7 df ce ee 4e 1b ff  ..;...c......N..
+    0040  ca 9a a4 4c 4b 11 b8 89 22 57 e3 67 c2 f1 4b af  ...LK..."W.g..K.
+    0050  f4 dd 4d 15 86 47 8a 66 11 a9 8e 5f a4 36 1e 6e  ..M..G.f..._.6.n
+    0060  09 31 a5 08 3f c1 d8 bb 51 d7 7c 63 9f 2b 86 3c  .1..?...Q.|c.+.<
+    0070  b1 42 18 af 57 cc f5 62 3e 31 52 49 88 02 d9 db  .B..W..b>1RI....
+    0080  66 01 18 b7 2a 63 ad 1b 98 ac a2 ea 93 6c 47 31  f...*c.......lG1
+    0090  29 21 2b 78 b8 11 01 0c 9e 98 b7 27 35 57 d0 57  )!+x.......'5W.W
+    00a0  e0 64 1c 82 06 de 16 3b a5 95 d0 e3 51 c1 21 a1  .d.....;....Q.!.
+    00b0  9f d7 2f 76 d5 b7 9b 0a 17 65 ca 78 5d 42 a1 6e  ../v.....e.x]B.n
+    00c0  ea 41 cf b7 13 bd 0b 46 01 09 98 be 90 83 4c 52  .A.....F......LR
+    00d0  12 2b 25 f5 e4 ac e1 84 6b 85 46 e8 78 ec 53 25  .+%.....k.F.x.S%
+    00e0  61 80 06 d9 00                                   a....
+[16:48:26.569] [INIT 20/22] op=0x87 uid=18 len=387 fragments=1
+[16:48:26.569]   sent (last datagram):
+    0000  1e 06 00 87 12 00 04 74 65 73 74 00 01 00 00 00  .......test.....
+    0010  00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff  ................
+    0020  00 00 00 03 04 00 01 01 00 00 00 09 50 72 6f 66  ............Prof
+    0030  69 6c 65 20 31 94 01 00 00 00 00 01 00 01 00 01  ile 1...........
+    0040  00 02 00 01 00 03 00 3c 00 3f 00 00 00 0d 01 00  .......<.?......
+    0050  03 02 0e 01 00 01 02 0f 01 00 02 02 10 01 00 00  ................
+    0060  02 11 01 00 00 02 12 01 00 00 02 00 00 00 00 00  ................
+    0070  00 00 00 00 00 00 00 00 00 00 00 00 01 02 00 00  ................
+    0080  00 09 50 72 6f 66 69 6c 65 20 32 00 00 00 00 3f  ..Profile 2....?
+    0090  00 00 00 0d 01 00 03 02 0e 01 00 01 02 0f 01 00  ................
+    00a0  02 02 10 01 00 00 02 11 01 00 00 02 12 01 00 00  ................
+    00b0  02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+    00c0  00 00 01 03 00 00 00 09 50 72 6f 66 69 6c 65 20  ........Profile 
+    00d0  33 00 00 00 00 3f 00 00 00 0d 01 00 03 02 0e 01  3....?..........
+    00e0  00 01 02 0f 01 00 02 02 10 01 00 00 02 11 01 00  ................
+    00f0  00 02 12 01 00 00 02 00 00 00 00 00 00 00 00 00  ................
+    ... (134 more bytes)
+[16:48:26.600] [INIT 21/22] op=0x94 uid=19 len=16 fragments=1
+[16:48:26.600]   sent (last datagram):
+    0000  1f 06 00 94 13 00 00 00 00 00 00 00 00 00 00 00  ................
+    0010  00 00 00                                         ...
+[16:48:26.631] [INIT 22/22] op=0xae uid=20 len=6 fragments=1
+[16:48:26.631]   sent (last datagram):
+    0000  20 06 00 ae 14 00 00 00 00                        ........
+[16:48:26.631] [INIT] sequence complete (client is now in the lobby, or has stalled)
+[16:48:26.674] [UDP] #8 from ('127.0.0.1', 54002) len=6
+    0000  07 20 ff fc 78 ff                                . ..x.
+[16:48:26.675]   client_seq=7 client_ack=32 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:27.183] [UDP] #9 from ('127.0.0.1', 54002) len=4
+    0000  08 21 78 fc                                      .!x.
+[16:48:27.183]   client_seq=8 client_ack=33 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:27.689] [UDP] #10 from ('127.0.0.1', 54002) len=4
+    0000  09 22 78 fc                                      ."x.
+[16:48:27.690]   client_seq=9 client_ack=34 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:28.199] [UDP] #11 from ('127.0.0.1', 54002) len=10
+    0000  0a 23 78 48 05 02 02 00 00 00                    .#xH......
+[16:48:28.199]   client_seq=10 client_ack=35 bundled=False term=0x78 first_byte=0x48 payload_len=7
+[16:48:28.200]   ** client request after sign-in: first_byte=0x48 -- inspect this
+[16:48:28.201] [PROFILE] selected profile 2 from 0x48 48 05 02 02 00 00 00
+[16:48:28.701] [UDP] #12 from ('127.0.0.1', 54002) len=4
+    0000  0b 25 78 fc                                      .%x.
+[16:48:28.701]   client_seq=11 client_ack=37 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:29.204] [UDP] #13 from ('127.0.0.1', 54002) len=10
+    0000  0c 26 78 48 06 02 03 00 00 00                    .&xH......
+[16:48:29.205]   client_seq=12 client_ack=38 bundled=False term=0x78 first_byte=0x48 payload_len=7
+[16:48:29.205]   ** client request after sign-in: first_byte=0x48 -- inspect this
+[16:48:29.206] [PROFILE] selected profile 3 from 0x48 48 06 02 03 00 00 00
+[16:48:29.714] [UDP] #14 from ('127.0.0.1', 54002) len=11
+    0000  0d 28 78 48 07 01 02 00 00 00 00                 .(xH.......
+[16:48:29.714]   client_seq=13 client_ack=40 bundled=False term=0x78 first_byte=0x48 payload_len=8
+[16:48:29.714]   ** client request after sign-in: first_byte=0x48 -- inspect this
+[16:48:30.219] [UDP] #15 from ('127.0.0.1', 54002) len=11
+    0000  0e 29 78 48 08 01 03 00 00 00 00                 .)xH.......
+[16:48:30.219]   client_seq=14 client_ack=41 bundled=False term=0x78 first_byte=0x48 payload_len=8
+[16:48:30.219]   ** client request after sign-in: first_byte=0x48 -- inspect this
+[16:48:30.720] [UDP] #16 from ('127.0.0.1', 54002) len=10
+    0000  0f 2a 78 48 09 02 01 00 00 00                    .*xH......
+[16:48:30.720]   client_seq=15 client_ack=42 bundled=False term=0x78 first_byte=0x48 payload_len=7
+[16:48:30.720]   ** client request after sign-in: first_byte=0x48 -- inspect this
+[16:48:30.721] [PROFILE] selected profile 1 from 0x48 48 09 02 01 00 00 00
+[16:48:31.219] [UDP] #17 from ('127.0.0.1', 54002) len=4
+    0000  10 2c 78 fc                                      .,x.
+[16:48:31.220]   client_seq=16 client_ack=44 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:31.720] [UDP] #18 from ('127.0.0.1', 54002) len=4
+    0000  11 2d 78 fc                                      .-x.
+[16:48:31.721]   client_seq=17 client_ack=45 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:32.254] [UDP] #19 from ('127.0.0.1', 54002) len=4
+    0000  12 2e 78 fc                                      ..x.
+[16:48:32.254]   client_seq=18 client_ack=46 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:32.772] [UDP] #20 from ('127.0.0.1', 54002) len=4
+    0000  13 2f 78 fc                                      ./x.
+[16:48:32.772]   client_seq=19 client_ack=47 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:33.279] [UDP] #21 from ('127.0.0.1', 54002) len=4
+    0000  14 30 78 fc                                      .0x.
+[16:48:33.279]   client_seq=20 client_ack=48 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:33.786] [UDP] #22 from ('127.0.0.1', 54002) len=4
+    0000  15 31 78 fc                                      .1x.
+[16:48:33.787]   client_seq=21 client_ack=49 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:34.294] [UDP] #23 from ('127.0.0.1', 54002) len=4
+    0000  16 32 78 fc                                      .2x.
+[16:48:34.294]   client_seq=22 client_ack=50 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:34.804] [UDP] #24 from ('127.0.0.1', 54002) len=4
+    0000  17 33 78 fc                                      .3x.
+[16:48:34.804]   client_seq=23 client_ack=51 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:35.315] [UDP] #25 from ('127.0.0.1', 54002) len=4
+    0000  18 34 78 fc                                      .4x.
+[16:48:35.315]   client_seq=24 client_ack=52 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:35.819] [UDP] #26 from ('127.0.0.1', 54002) len=4
+    0000  19 35 78 fc                                      .5x.
+[16:48:35.820]   client_seq=25 client_ack=53 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:36.338] [UDP] #27 from ('127.0.0.1', 54002) len=4
+    0000  1a 36 78 fc                                      .6x.
+[16:48:36.338]   client_seq=26 client_ack=54 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:36.841] [UDP] #28 from ('127.0.0.1', 54002) len=4
+    0000  1b 37 78 fc                                      .7x.
+[16:48:36.841]   client_seq=27 client_ack=55 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:37.348] [UDP] #29 from ('127.0.0.1', 54002) len=4
+    0000  1c 38 78 fc                                      .8x.
+[16:48:37.349]   client_seq=28 client_ack=56 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:37.853] [UDP] #30 from ('127.0.0.1', 54002) len=4
+    0000  1d 39 78 fc                                      .9x.
+[16:48:37.853]   client_seq=29 client_ack=57 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:38.357] [UDP] #31 from ('127.0.0.1', 54002) len=4
+    0000  1e 3a 78 fc                                      .:x.
+[16:48:38.358]   client_seq=30 client_ack=58 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:38.859] [UDP] #32 from ('127.0.0.1', 54002) len=4
+    0000  1f 3b 78 fc                                      .;x.
+[16:48:38.860]   client_seq=31 client_ack=59 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:39.367] [UDP] #33 from ('127.0.0.1', 54002) len=4
+    0000  20 3c 78 fc                                       <x.
+[16:48:39.368]   client_seq=32 client_ack=60 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:39.876] [UDP] #34 from ('127.0.0.1', 54002) len=4
+    0000  21 3d 78 fc                                      !=x.
+[16:48:39.876]   client_seq=33 client_ack=61 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:40.386] [UDP] #35 from ('127.0.0.1', 54002) len=4
+    0000  22 3e 78 fc                                      ">x.
+[16:48:40.387]   client_seq=34 client_ack=62 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:40.912] [UDP] #36 from ('127.0.0.1', 54002) len=4
+    0000  23 3f 78 fc                                      #?x.
+[16:48:40.912]   client_seq=35 client_ack=63 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:41.419] [UDP] #37 from ('127.0.0.1', 54002) len=4
+    0000  24 40 78 fc                                      $@x.
+[16:48:41.419]   client_seq=36 client_ack=64 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:41.930] [UDP] #38 from ('127.0.0.1', 54002) len=4
+    0000  25 41 78 fc                                      %Ax.
+[16:48:41.930]   client_seq=37 client_ack=65 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:42.441] [UDP] #39 from ('127.0.0.1', 54002) len=4
+    0000  26 42 78 fc                                      &Bx.
+[16:48:42.441]   client_seq=38 client_ack=66 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:42.943] [UDP] #40 from ('127.0.0.1', 54002) len=4
+    0000  27 43 78 fc                                      'Cx.
+[16:48:42.943]   client_seq=39 client_ack=67 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:43.450] [UDP] #41 from ('127.0.0.1', 54002) len=4
+    0000  28 44 78 fc                                      (Dx.
+[16:48:43.450]   client_seq=40 client_ack=68 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:43.956] [UDP] #42 from ('127.0.0.1', 54002) len=4
+    0000  29 45 78 fc                                      )Ex.
+[16:48:43.956]   client_seq=41 client_ack=69 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:44.456] [UDP] #43 from ('127.0.0.1', 54002) len=4
+    0000  2a 46 78 fc                                      *Fx.
+[16:48:44.456]   client_seq=42 client_ack=70 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:44.961] [UDP] #44 from ('127.0.0.1', 54002) len=4
+    0000  2b 47 78 fc                                      +Gx.
+[16:48:44.961]   client_seq=43 client_ack=71 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:45.490] [UDP] #45 from ('127.0.0.1', 54002) len=4
+    0000  2c 48 78 fc                                      ,Hx.
+[16:48:45.491]   client_seq=44 client_ack=72 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:45.994] [UDP] #46 from ('127.0.0.1', 54002) len=4
+    0000  2d 49 78 fc                                      -Ix.
+[16:48:45.994]   client_seq=45 client_ack=73 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:46.498] [UDP] #47 from ('127.0.0.1', 54002) len=4
+    0000  2e 4a 78 fc                                      .Jx.
+[16:48:46.499]   client_seq=46 client_ack=74 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:47.003] [UDP] #48 from ('127.0.0.1', 54002) len=4
+    0000  2f 4b 78 fc                                      /Kx.
+[16:48:47.003]   client_seq=47 client_ack=75 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:47.507] [UDP] #49 from ('127.0.0.1', 54002) len=67
+    0000  30 4c 78 45 0a 00 01 00 00 00 03 04 03 00 00 f8  0LxE............
+    0010  04 64 07 01 00 00 00 01 00 00 00 32 00 00 00 32  .d.........2...2
+    0020  00 08 64 3c 00 00 00 00 00 00 00 33 00 00 00 33  ..d<.......3...3
+    0030  00 64 08 28 00 00 00 ff ff ff ff 03 00 00 00 01  .d.(............
+    0040  00 00 00                                         ...
+[16:48:47.507]   client_seq=48 client_ack=76 bundled=False term=0x78 first_byte=0x45 payload_len=64
+[16:48:47.507]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[16:48:47.508]   equipment request (profile 1): inst 772 id 1272 slot 100 -> 7 qty 1; inst 50 id 50 slot 8 -> 100 qty 60; inst 51 id 51 slot 100 -> 8 qty 40
+[16:48:47.509]   equipment now: slot 2 = id 31 x1, slot 4 = id 45 x1, slot 7 = id 1272 x1, slot 8 = id 51 x40
+[16:48:47.509]   -> 0x87 equipment revision=58618c39 (local model cache refresh)
+[16:48:48.012] [UDP] #50 from ('127.0.0.1', 54002) len=4
+    0000  31 4e 78 fc                                      1Nx.
+[16:48:48.012]   client_seq=49 client_ack=78 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:48.522] [UDP] #51 from ('127.0.0.1', 54002) len=4
+    0000  32 4f 78 fc                                      2Ox.
+[16:48:48.522]   client_seq=50 client_ack=79 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:49.023] [UDP] #52 from ('127.0.0.1', 54002) len=10
+    0000  33 50 78 48 0b 02 02 00 00 00                    3PxH......
+[16:48:49.023]   client_seq=51 client_ack=80 bundled=False term=0x78 first_byte=0x48 payload_len=7
+[16:48:49.023]   ** client request after sign-in: first_byte=0x48 -- inspect this
+[16:48:49.025] [PROFILE] selected profile 2 from 0x48 48 0b 02 02 00 00 00
+[16:48:49.528] [UDP] #53 from ('127.0.0.1', 54002) len=4
+    0000  34 52 78 fc                                      4Rx.
+[16:48:49.528]   client_seq=52 client_ack=82 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:50.031] [UDP] #54 from ('127.0.0.1', 54002) len=4
+    0000  35 53 78 fc                                      5Sx.
+[16:48:50.031]   client_seq=53 client_ack=83 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:50.534] [UDP] #55 from ('127.0.0.1', 54002) len=4
+    0000  36 54 78 fc                                      6Tx.
+[16:48:50.534]   client_seq=54 client_ack=84 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:51.040] [UDP] #56 from ('127.0.0.1', 54002) len=4
+    0000  37 55 78 fc                                      7Ux.
+[16:48:51.041]   client_seq=55 client_ack=85 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:51.540] [UDP] #57 from ('127.0.0.1', 54002) len=4
+    0000  38 56 78 fc                                      8Vx.
+[16:48:51.541]   client_seq=56 client_ack=86 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:52.040] [UDP] #58 from ('127.0.0.1', 54002) len=4
+    0000  39 57 78 fc                                      9Wx.
+[16:48:52.041]   client_seq=57 client_ack=87 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:52.547] [UDP] #59 from ('127.0.0.1', 54002) len=4
+    0000  3a 58 78 fc                                      :Xx.
+[16:48:52.547]   client_seq=58 client_ack=88 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:53.047] [UDP] #60 from ('127.0.0.1', 54002) len=51
+    0000  3b 59 78 45 0c 00 02 00 00 00 02 05 03 00 00 f9  ;YxE............
+    0010  04 64 07 01 00 00 00 01 00 00 00 33 00 00 00 33  .d.........3...3
+    0020  00 64 08 28 00 00 00 ff ff ff ff 03 00 00 00 02  .d.(............
+    0030  00 00 00                                         ...
+[16:48:53.047]   client_seq=59 client_ack=89 bundled=False term=0x78 first_byte=0x45 payload_len=48
+[16:48:53.047]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[16:48:53.047]   equipment request (profile 2): inst 773 id 1273 slot 100 -> 7 qty 1; inst 51 id 51 slot 100 -> 8 qty 40
+[16:48:53.048]   equipment now: slot 7 = id 1273 x1, slot 8 = id 51 x40
+[16:48:53.049]   -> 0x87 equipment revision=02cfd484 (local model cache refresh)
+[16:48:53.547] [UDP] #61 from ('127.0.0.1', 54002) len=10
+    0000  3c 5b 78 48 0d 02 03 00 00 00                    <[xH......
+[16:48:53.547]   client_seq=60 client_ack=91 bundled=False term=0x78 first_byte=0x48 payload_len=7
+[16:48:53.547]   ** client request after sign-in: first_byte=0x48 -- inspect this
+[16:48:53.548] [PROFILE] selected profile 3 from 0x48 48 0d 02 03 00 00 00
+[16:48:54.075] [UDP] #62 from ('127.0.0.1', 54002) len=4
+    0000  3d 5d 78 fc                                      =]x.
+[16:48:54.075]   client_seq=61 client_ack=93 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:54.578] [UDP] #63 from ('127.0.0.1', 54002) len=4
+    0000  3e 5e 78 fc                                      >^x.
+[16:48:54.578]   client_seq=62 client_ack=94 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:55.078] [UDP] #64 from ('127.0.0.1', 54002) len=4
+    0000  3f 5f 78 fc                                      ?_x.
+[16:48:55.078]   client_seq=63 client_ack=95 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:55.578] [UDP] #65 from ('127.0.0.1', 54002) len=51
+    0000  40 60 78 45 0e 00 03 00 00 00 02 57 02 00 00 2d  @`xE.......W...-
+    0010  04 64 07 01 00 00 00 01 00 00 00 43 01 00 00 43  .d.........C...C
+    0020  01 64 08 c8 00 00 00 ff ff ff ff 03 00 00 00 03  .d..............
+    0030  00 00 00                                         ...
+[16:48:55.578]   client_seq=64 client_ack=96 bundled=False term=0x78 first_byte=0x45 payload_len=48
+[16:48:55.578]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[16:48:55.578]   equipment request (profile 3): inst 599 id 1069 slot 100 -> 7 qty 1; inst 323 id 323 slot 100 -> 8 qty 200
+[16:48:55.579]   equipment now: slot 7 = id 1069 x1, slot 8 = id 323 x200
+[16:48:55.580]   -> 0x87 equipment revision=b9b73eeb (local model cache refresh)
+[16:48:56.083] [UDP] #66 from ('127.0.0.1', 54002) len=4
+    0000  41 62 78 fc                                      Abx.
+[16:48:56.083]   client_seq=65 client_ack=98 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:56.586] [UDP] #67 from ('127.0.0.1', 54002) len=10
+    0000  42 63 78 48 0f 02 01 00 00 00                    BcxH......
+[16:48:56.586]   client_seq=66 client_ack=99 bundled=False term=0x78 first_byte=0x48 payload_len=7
+[16:48:56.586]   ** client request after sign-in: first_byte=0x48 -- inspect this
+[16:48:56.587] [PROFILE] selected profile 1 from 0x48 48 0f 02 01 00 00 00
+[16:48:57.088] [UDP] #68 from ('127.0.0.1', 54002) len=4
+    0000  43 65 78 fc                                      Cex.
+[16:48:57.088]   client_seq=67 client_ack=101 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:57.589] [UDP] #69 from ('127.0.0.1', 54002) len=4
+    0000  44 66 78 fc                                      Dfx.
+[16:48:57.589]   client_seq=68 client_ack=102 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:58.093] [UDP] #70 from ('127.0.0.1', 54002) len=4
+    0000  45 67 78 fc                                      Egx.
+[16:48:58.093]   client_seq=69 client_ack=103 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:58.596] [UDP] #71 from ('127.0.0.1', 54002) len=4
+    0000  46 68 78 fc                                      Fhx.
+[16:48:58.596]   client_seq=70 client_ack=104 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:59.100] [UDP] #72 from ('127.0.0.1', 54002) len=4
+    0000  47 69 78 fc                                      Gix.
+[16:48:59.100]   client_seq=71 client_ack=105 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:48:59.606] [UDP] #73 from ('127.0.0.1', 54002) len=4
+    0000  48 6a 78 fc                                      Hjx.
+[16:48:59.606]   client_seq=72 client_ack=106 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:00.110] [UDP] #74 from ('127.0.0.1', 54002) len=4
+    0000  49 6b 78 fc                                      Ikx.
+[16:49:00.111]   client_seq=73 client_ack=107 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:00.615] [UDP] #75 from ('127.0.0.1', 54002) len=83
+    0000  4a 6c 78 45 10 00 01 00 00 00 04 a0 02 00 00 8a  JlxE............
+    0010  04 64 0a 01 00 00 00 01 00 00 00 33 00 00 00 33  .d.........3...3
+    0020  00 08 64 28 00 00 00 00 00 00 00 33 00 00 00 33  ..d(.......3...3
+    0030  00 64 08 28 00 00 00 ff ff ff ff a8 04 00 00 a8  .d.(............
+    0040  04 64 09 32 00 00 00 ff ff ff ff 03 00 00 00 04  .d.2............
+    0050  00 00 00                                         ...
+[16:49:00.616]   client_seq=74 client_ack=108 bundled=False term=0x78 first_byte=0x45 payload_len=80
+[16:49:00.616]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[16:49:00.616]   equipment request (profile 1): inst 672 id 1162 slot 100 -> 10 qty 1; inst 51 id 51 slot 8 -> 100 qty 40; inst 51 id 51 slot 100 -> 8 qty 40; inst 1192 id 1192 slot 100 -> 9 qty 50
+[16:49:00.617]   equipment now: slot 2 = id 31 x1, slot 4 = id 45 x1, slot 7 = id 1272 x1, slot 8 = id 51 x40, slot 9 = id 1192 x50, slot 10 = id 1162 x1
+[16:49:00.619]   -> 0x87 equipment revision=4972f60e (local model cache refresh)
+[16:49:01.121] [UDP] #76 from ('127.0.0.1', 54002) len=4
+    0000  4b 6e 78 fc                                      Knx.
+[16:49:01.121]   client_seq=75 client_ack=110 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:01.624] [UDP] #77 from ('127.0.0.1', 54002) len=4
+    0000  4c 6f 78 fc                                      Lox.
+[16:49:01.624]   client_seq=76 client_ack=111 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:02.134] [UDP] #78 from ('127.0.0.1', 54002) len=4
+    0000  4d 70 78 fc                                      Mpx.
+[16:49:02.134]   client_seq=77 client_ack=112 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:02.637] [UDP] #79 from ('127.0.0.1', 54002) len=4
+    0000  4e 71 78 fc                                      Nqx.
+[16:49:02.637]   client_seq=78 client_ack=113 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:03.146] [UDP] #80 from ('127.0.0.1', 54002) len=35
+    0000  4f 72 78 45 11 00 01 00 00 00 01 1c 03 00 00 10  OrxE............
+    0010  05 64 16 01 00 00 00 01 00 00 00 03 00 00 00 05  .d..............
+    0020  00 00 00                                         ...
+[16:49:03.147]   client_seq=79 client_ack=114 bundled=False term=0x78 first_byte=0x45 payload_len=32
+[16:49:03.147]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[16:49:03.147]   equipment request (profile 1): inst 796 id 1296 slot 100 -> 22 qty 1
+[16:49:03.148]   equipment now: slot 2 = id 31 x1, slot 4 = id 45 x1, slot 7 = id 1272 x1, slot 8 = id 51 x40, slot 9 = id 1192 x50, slot 10 = id 1162 x1, slot 22 = id 1296 x1
+[16:49:03.149]   -> 0x87 equipment revision=c72d8735 (local model cache refresh)
+[16:49:03.648] [UDP] #81 from ('127.0.0.1', 54002) len=4
+    0000  50 74 78 fc                                      Ptx.
+[16:49:03.648]   client_seq=80 client_ack=116 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:04.150] [UDP] #82 from ('127.0.0.1', 54002) len=4
+    0000  51 75 78 fc                                      Qux.
+[16:49:04.150]   client_seq=81 client_ack=117 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:04.653] [UDP] #83 from ('127.0.0.1', 54002) len=4
+    0000  52 76 78 fc                                      Rvx.
+[16:49:04.653]   client_seq=82 client_ack=118 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:05.153] [UDP] #84 from ('127.0.0.1', 54002) len=10
+    0000  53 77 78 48 12 02 02 00 00 00                    SwxH......
+[16:49:05.153]   client_seq=83 client_ack=119 bundled=False term=0x78 first_byte=0x48 payload_len=7
+[16:49:05.153]   ** client request after sign-in: first_byte=0x48 -- inspect this
+[16:49:05.155] [PROFILE] selected profile 2 from 0x48 48 12 02 02 00 00 00
+[16:49:05.659] [UDP] #85 from ('127.0.0.1', 54002) len=4
+    0000  54 79 78 fc                                      Tyx.
+[16:49:05.659]   client_seq=84 client_ack=121 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:06.162] [UDP] #86 from ('127.0.0.1', 54002) len=4
+    0000  55 7a 78 fc                                      Uzx.
+[16:49:06.162]   client_seq=85 client_ack=122 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:06.664] [UDP] #87 from ('127.0.0.1', 54002) len=4
+    0000  56 7b 78 fc                                      V{x.
+[16:49:06.664]   client_seq=86 client_ack=123 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:07.170] [UDP] #88 from ('127.0.0.1', 54002) len=4
+    0000  57 7c 78 fc                                      W|x.
+[16:49:07.170]   client_seq=87 client_ack=124 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:07.673] [UDP] #89 from ('127.0.0.1', 54002) len=83
+    0000  58 7d 78 45 13 00 02 00 00 00 04 9f 02 00 00 89  X}xE............
+    0010  04 64 0a 01 00 00 00 01 00 00 00 33 00 00 00 33  .d.........3...3
+    0020  00 08 64 28 00 00 00 00 00 00 00 33 00 00 00 33  ..d(.......3...3
+    0030  00 64 08 28 00 00 00 ff ff ff ff a8 04 00 00 a8  .d.(............
+    0040  04 64 09 32 00 00 00 ff ff ff ff 03 00 00 00 06  .d.2............
+    0050  00 00 00                                         ...
+[16:49:07.673]   client_seq=88 client_ack=125 bundled=False term=0x78 first_byte=0x45 payload_len=80
+[16:49:07.673]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[16:49:07.674]   equipment request (profile 2): inst 671 id 1161 slot 100 -> 10 qty 1; inst 51 id 51 slot 8 -> 100 qty 40; inst 51 id 51 slot 100 -> 8 qty 40; inst 1192 id 1192 slot 100 -> 9 qty 50
+[16:49:07.675]   equipment now: slot 7 = id 1273 x1, slot 8 = id 51 x40, slot 9 = id 1192 x50, slot 10 = id 1161 x1
+[16:49:07.677]   -> 0x87 equipment revision=32075b85 (local model cache refresh)
+[16:49:08.177] [UDP] #90 from ('127.0.0.1', 54002) len=4
+    0000  59 7f 78 fc                                      Y.x.
+[16:49:08.178]   client_seq=89 client_ack=127 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:08.678] [UDP] #91 from ('127.0.0.1', 54002) len=10
+    0000  5a 80 78 48 14 02 03 00 00 00                    Z.xH......
+[16:49:08.678]   client_seq=90 client_ack=128 bundled=False term=0x78 first_byte=0x48 payload_len=7
+[16:49:08.678]   ** client request after sign-in: first_byte=0x48 -- inspect this
+[16:49:08.680] [PROFILE] selected profile 3 from 0x48 48 14 02 03 00 00 00
+[16:49:09.181] [UDP] #92 from ('127.0.0.1', 54002) len=4
+    0000  5b 82 78 fc                                      [.x.
+[16:49:09.181]   client_seq=91 client_ack=130 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:09.686] [UDP] #93 from ('127.0.0.1', 54002) len=83
+    0000  5c 83 78 45 15 00 03 00 00 00 04 64 00 00 00 7e  \.xE.......d...~
+    0010  00 64 0a 01 00 00 00 01 00 00 00 43 01 00 00 43  .d.........C...C
+    0020  01 08 64 c8 00 00 00 00 00 00 00 43 01 00 00 43  ..d........C...C
+    0030  01 64 08 c8 00 00 00 ff ff ff ff 94 04 00 00 94  .d..............
+    0040  04 64 09 32 00 00 00 ff ff ff ff 03 00 00 00 07  .d.2............
+    0050  00 00 00                                         ...
+[16:49:09.686]   client_seq=92 client_ack=131 bundled=False term=0x78 first_byte=0x45 payload_len=80
+[16:49:09.686]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[16:49:09.686]   equipment request (profile 3): inst 100 id 126 slot 100 -> 10 qty 1; inst 323 id 323 slot 8 -> 100 qty 200; inst 323 id 323 slot 100 -> 8 qty 200; inst 1172 id 1172 slot 100 -> 9 qty 50
+[16:49:09.687]   equipment now: slot 7 = id 1069 x1, slot 8 = id 323 x200, slot 9 = id 1172 x50, slot 10 = id 126 x1
+[16:49:09.689]   -> 0x87 equipment revision=65b28c1c (local model cache refresh)
+[16:49:10.188] [UDP] #94 from ('127.0.0.1', 54002) len=4
+    0000  5d 85 78 fc                                      ].x.
+[16:49:10.189]   client_seq=93 client_ack=133 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:10.705] [UDP] #95 from ('127.0.0.1', 54002) len=4
+    0000  5e 86 78 fc                                      ^.x.
+[16:49:10.705]   client_seq=94 client_ack=134 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:11.212] [UDP] #96 from ('127.0.0.1', 54002) len=12
+    0000  5f 87 78 2f 16 ff ff ff ff 00 57 00              _.x/......W.
+[16:49:11.212]   client_seq=95 client_ack=135 bundled=False term=0x78 first_byte=0x2f payload_len=9
+[16:49:11.212]   ** client request after sign-in: first_byte=0x2f -- inspect this
+[16:49:11.213] [SOLO] Play request: ticked modes byte=0x57 (bits 01010111)
+[16:49:11.213] [MATCH PROFILE] player=test mode=all overlay=[(7, 1069, 1, 599), (10, 126, 1, 100), (8, 323, 200, 293), (9, 1172, 50, 336)]
+[16:49:11.214] [SOLO BOT] slot=1 name=Эдик Заяц kit=blackmarket_3
+[16:49:11.214] [SOLO BOT] slot=2 name=Сеня Шпала kit=renesanse_3
+[16:49:11.215] [SOLO BOT] slot=3 name=Доктор Рашпиль kit=edge_3
+[16:49:11.216] [SOLO BOT] slot=4 name=Димка Дуб kit=renesanse_3
+[16:49:11.216] [SOLO BOT] slot=5 name=Толян Батон kit=blackmarket_3
+[16:49:11.217] [SOLO BOT] slot=6 name=Трофим Меткий kit=scavenger_3
+[16:49:11.218] [SOLO BOT] slot=7 name=Толян Череп kit=blackmarket_3
+[16:49:11.218] [SOLO BOT] slot=8 name=Толик Змей kit=edge_3
+[16:49:11.219] [SOLO BOT] slot=9 name=Алик Север kit=edge_3
+[16:49:11.219] [SOLO BOT] slot=10 name=Аристарх Пупкин kit=edge_3
+[16:49:11.220] [SOLO BOT] slot=11 name=Аристарх Шпала kit=scavenger_3
+[16:49:11.220] [SOLO BOT] slot=12 name=Аристарх Меткий kit=renesanse_3
+[16:49:11.221] [SOLO BOT] slot=13 name=Аристарх Косой kit=scavenger_3
+[16:49:11.222] [SOLO BOT] slot=14 name=Петя Сизый kit=scavenger_3
+[16:49:11.223] [SOLO BOT] slot=15 name=Стас Косой kit=edge_3
+[16:49:11.225] [SOLO] 0x83/0x5B local match: map=level_08_evn_br_v2 kind=1 bots=15 options=10488 B packed=1375 B fragments=2
+    0000  89 5f 00 ff 83 23 01 a7 d4 ea e8 2f 32 51 67 4b  ._...#...../2QgK
+    0010  4d 55 9d 86 81 bd 9e 49 75 a1 8c 59 bb 12 7e 06  MU.....Iu..Y..~.
+    0020  31 1d 3d bf 6c 06 d0 19 98 ee fa a5 02 58 6b 66  1.=.l........Xkf
+    0030  0b e1 92 10 7b d1 ff 46 6f 52 25 d6 16 ff 26 ef  ....{..FoR%...&.
+    ... (424 more bytes)
+[16:49:11.819] [UDP] #97 from ('127.0.0.1', 54002) len=4
+    0000  60 8a 78 fc                                      `.x.
+[16:49:11.819]   client_seq=96 client_ack=138 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:12.379] [UDP] #98 from ('127.0.0.1', 54002) len=4
+    0000  61 8b 78 fc                                      a.x.
+[16:49:12.380]   client_seq=97 client_ack=139 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:12.973] [UDP] #99 from ('127.0.0.1', 54002) len=4
+    0000  62 8c 78 fc                                      b.x.
+[16:49:12.973]   client_seq=98 client_ack=140 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:13.504] [UDP] #100 from ('127.0.0.1', 54002) len=4
+    0000  63 8d 78 fc                                      c.x.
+[16:49:13.504]   client_seq=99 client_ack=141 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:14.027] [UDP] #101 from ('127.0.0.1', 54002) len=4
+    0000  64 8e 78 fc                                      d.x.
+[16:49:14.028]   client_seq=100 client_ack=142 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:14.529] [UDP] #102 from ('127.0.0.1', 54002) len=4
+    0000  65 8f 78 fc                                      e.x.
+[16:49:14.529]   client_seq=101 client_ack=143 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:15.059] [UDP] #103 from ('127.0.0.1', 54002) len=4
+    0000  66 90 78 fc                                      f.x.
+[16:49:15.059]   client_seq=102 client_ack=144 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:15.796] [UDP] #104 from ('127.0.0.1', 54002) len=4
+    0000  67 91 78 fc                                      g.x.
+[16:49:15.796]   client_seq=103 client_ack=145 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:16.369] [UDP] #105 from ('127.0.0.1', 54002) len=4
+    0000  68 92 78 fc                                      h.x.
+[16:49:16.369]   client_seq=104 client_ack=146 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:16.873] [UDP] #106 from ('127.0.0.1', 54002) len=4
+    0000  69 93 78 fc                                      i.x.
+[16:49:16.873]   client_seq=105 client_ack=147 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:17.374] [UDP] #107 from ('127.0.0.1', 54002) len=4
+    0000  6a 94 78 fc                                      j.x.
+[16:49:17.374]   client_seq=106 client_ack=148 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:17.880] [UDP] #108 from ('127.0.0.1', 54002) len=4
+    0000  6b 95 78 fc                                      k.x.
+[16:49:17.880]   client_seq=107 client_ack=149 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:18.380] [UDP] #109 from ('127.0.0.1', 54002) len=4
+    0000  6c 96 78 fc                                      l.x.
+[16:49:18.380]   client_seq=108 client_ack=150 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:18.880] [UDP] #110 from ('127.0.0.1', 54002) len=4
+    0000  6d 97 78 fc                                      m.x.
+[16:49:18.880]   client_seq=109 client_ack=151 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:19.384] [UDP] #111 from ('127.0.0.1', 54002) len=4
+    0000  6e 98 78 fc                                      n.x.
+[16:49:19.384]   client_seq=110 client_ack=152 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:19.889] [UDP] #112 from ('127.0.0.1', 54002) len=4
+    0000  6f 99 78 fc                                      o.x.
+[16:49:19.890]   client_seq=111 client_ack=153 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:20.395] [UDP] #113 from ('127.0.0.1', 54002) len=4
+    0000  70 9a 78 fc                                      p.x.
+[16:49:20.395]   client_seq=112 client_ack=154 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:20.898] [UDP] #114 from ('127.0.0.1', 54002) len=4
+    0000  71 9b 78 fc                                      q.x.
+[16:49:20.898]   client_seq=113 client_ack=155 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:21.399] [UDP] #115 from ('127.0.0.1', 54002) len=4
+    0000  72 9c 78 fc                                      r.x.
+[16:49:21.399]   client_seq=114 client_ack=156 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:23.294] [UDP] #116 from ('127.0.0.1', 54002) len=4
+    0000  73 a0 78 fc                                      s.x.
+[16:49:23.295]   client_seq=115 client_ack=160 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:24.149] [UDP] #117 from ('127.0.0.1', 54002) len=4
+    0000  74 a1 78 fc                                      t.x.
+[16:49:24.149]   client_seq=116 client_ack=161 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:24.650] [UDP] #118 from ('127.0.0.1', 54002) len=4
+    0000  75 a2 78 fc                                      u.x.
+[16:49:24.650]   client_seq=117 client_ack=162 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:25.151] [UDP] #119 from ('127.0.0.1', 54002) len=4
+    0000  76 a3 78 fc                                      v.x.
+[16:49:25.151]   client_seq=118 client_ack=163 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:25.650] [UDP] #120 from ('127.0.0.1', 54002) len=4
+    0000  77 a4 78 fc                                      w.x.
+[16:49:25.650]   client_seq=119 client_ack=164 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:26.153] [UDP] #121 from ('127.0.0.1', 54002) len=4
+    0000  78 a5 78 fc                                      x.x.
+[16:49:26.154]   client_seq=120 client_ack=165 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:26.657] [UDP] #122 from ('127.0.0.1', 54002) len=4
+    0000  79 a6 78 fc                                      y.x.
+[16:49:26.657]   client_seq=121 client_ack=166 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:27.161] [UDP] #123 from ('127.0.0.1', 54002) len=4
+    0000  7a a7 78 fc                                      z.x.
+[16:49:27.162]   client_seq=122 client_ack=167 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:27.668] [UDP] #124 from ('127.0.0.1', 54002) len=4
+    0000  7b a8 78 fc                                      {.x.
+[16:49:27.668]   client_seq=123 client_ack=168 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:28.170] [UDP] #125 from ('127.0.0.1', 54002) len=4
+    0000  7c a9 78 fc                                      |.x.
+[16:49:28.170]   client_seq=124 client_ack=169 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:28.671] [UDP] #126 from ('127.0.0.1', 54002) len=4
+    0000  7d aa 78 fc                                      }.x.
+[16:49:28.671]   client_seq=125 client_ack=170 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:29.173] [UDP] #127 from ('127.0.0.1', 54002) len=4
+    0000  7e ab 78 fc                                      ~.x.
+[16:49:29.173]   client_seq=126 client_ack=171 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:29.674] [UDP] #128 from ('127.0.0.1', 54002) len=4
+    0000  7f ac 78 fc                                      ..x.
+[16:49:29.674]   client_seq=127 client_ack=172 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:30.177] [UDP] #129 from ('127.0.0.1', 54002) len=4
+    0000  80 ad 78 fc                                      ..x.
+[16:49:30.178]   client_seq=128 client_ack=173 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:30.682] [UDP] #130 from ('127.0.0.1', 54002) len=4
+    0000  81 ae 78 fc                                      ..x.
+[16:49:30.682]   client_seq=129 client_ack=174 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:31.189] [UDP] #131 from ('127.0.0.1', 54002) len=4
+    0000  82 af 78 fc                                      ..x.
+[16:49:31.189]   client_seq=130 client_ack=175 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:31.691] [UDP] #132 from ('127.0.0.1', 54002) len=4
+    0000  83 b0 78 fc                                      ..x.
+[16:49:31.691]   client_seq=131 client_ack=176 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:32.199] [UDP] #133 from ('127.0.0.1', 54002) len=4
+    0000  84 b1 78 fc                                      ..x.
+[16:49:32.199]   client_seq=132 client_ack=177 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:33.504] [UDP] #134 from ('127.0.0.1', 54002) len=4
+    0000  85 b3 78 fc                                      ..x.
+[16:49:33.505]   client_seq=133 client_ack=179 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:34.003] [UDP] #135 from ('127.0.0.1', 54002) len=4
+    0000  86 b4 78 fc                                      ..x.
+[16:49:34.019]   client_seq=134 client_ack=180 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:34.506] [UDP] #136 from ('127.0.0.1', 54002) len=4
+    0000  87 b5 78 fc                                      ..x.
+[16:49:34.506]   client_seq=135 client_ack=181 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:35.012] [UDP] #137 from ('127.0.0.1', 54002) len=4
+    0000  88 b6 78 fc                                      ..x.
+[16:49:35.012]   client_seq=136 client_ack=182 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:35.518] [UDP] #138 from ('127.0.0.1', 54002) len=4
+    0000  89 b7 78 fc                                      ..x.
+[16:49:35.518]   client_seq=137 client_ack=183 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:36.022] [UDP] #139 from ('127.0.0.1', 54002) len=4
+    0000  8a b8 78 fc                                      ..x.
+[16:49:36.022]   client_seq=138 client_ack=184 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:36.524] [UDP] #140 from ('127.0.0.1', 54002) len=4
+    0000  8b b9 78 fc                                      ..x.
+[16:49:36.524]   client_seq=139 client_ack=185 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:37.026] [UDP] #141 from ('127.0.0.1', 54002) len=4
+    0000  8c ba 78 fc                                      ..x.
+[16:49:37.026]   client_seq=140 client_ack=186 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:37.532] [UDP] #142 from ('127.0.0.1', 54002) len=4
+    0000  8d bb 78 fc                                      ..x.
+[16:49:37.532]   client_seq=141 client_ack=187 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:38.036] [UDP] #143 from ('127.0.0.1', 54002) len=4
+    0000  8e bc 78 fc                                      ..x.
+[16:49:38.036]   client_seq=142 client_ack=188 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:38.536] [UDP] #144 from ('127.0.0.1', 54002) len=4
+    0000  8f bd 78 fc                                      ..x.
+[16:49:38.537]   client_seq=143 client_ack=189 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:39.043] [UDP] #145 from ('127.0.0.1', 54002) len=4
+    0000  90 be 78 fc                                      ..x.
+[16:49:39.043]   client_seq=144 client_ack=190 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:39.545] [UDP] #146 from ('127.0.0.1', 54002) len=4
+    0000  91 bf 78 fc                                      ..x.
+[16:49:39.545]   client_seq=145 client_ack=191 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:40.044] [UDP] #147 from ('127.0.0.1', 54002) len=4
+    0000  92 c0 78 fc                                      ..x.
+[16:49:40.045]   client_seq=146 client_ack=192 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:40.552] [UDP] #148 from ('127.0.0.1', 54002) len=4
+    0000  93 c1 78 fc                                      ..x.
+[16:49:40.552]   client_seq=147 client_ack=193 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:41.054] [UDP] #149 from ('127.0.0.1', 54002) len=4
+    0000  94 c2 78 fc                                      ..x.
+[16:49:41.054]   client_seq=148 client_ack=194 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:41.553] [UDP] #150 from ('127.0.0.1', 54002) len=4
+    0000  95 c3 78 fc                                      ..x.
+[16:49:41.554]   client_seq=149 client_ack=195 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:42.058] [UDP] #151 from ('127.0.0.1', 54002) len=4
+    0000  96 c4 78 fc                                      ..x.
+[16:49:42.058]   client_seq=150 client_ack=196 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:42.564] [UDP] #152 from ('127.0.0.1', 54002) len=4
+    0000  97 c5 78 fc                                      ..x.
+[16:49:42.564]   client_seq=151 client_ack=197 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:43.066] [UDP] #153 from ('127.0.0.1', 54002) len=4
+    0000  98 c6 78 fc                                      ..x.
+[16:49:43.066]   client_seq=152 client_ack=198 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:43.573] [UDP] #154 from ('127.0.0.1', 54002) len=4
+    0000  99 c7 78 fc                                      ..x.
+[16:49:43.573]   client_seq=153 client_ack=199 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:44.076] [UDP] #155 from ('127.0.0.1', 54002) len=4
+    0000  9a c8 78 fc                                      ..x.
+[16:49:44.076]   client_seq=154 client_ack=200 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:44.575] [UDP] #156 from ('127.0.0.1', 54002) len=4
+    0000  9b c9 78 fc                                      ..x.
+[16:49:44.576]   client_seq=155 client_ack=201 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:45.080] [UDP] #157 from ('127.0.0.1', 54002) len=4
+    0000  9c ca 78 fc                                      ..x.
+[16:49:45.080]   client_seq=156 client_ack=202 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:45.586] [UDP] #158 from ('127.0.0.1', 54002) len=4
+    0000  9d cb 78 fc                                      ..x.
+[16:49:45.586]   client_seq=157 client_ack=203 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[16:49:46.086] [UDP] #159 from ('127.0.0.1', 54002) len=4
+    0000  9e cc 78 fc                                      ..x.
+[16:49:46.086]   client_seq=158 client_ack=204 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:06:35.987] equipment loaded from profile_state.json
+[17:06:35.992] equipment (profile 1): slot 7 = id 1069 x1, slot 8 = id 323 x200, slot 9 = id 1172 x50, slot 10 = id 126 x1
+[17:06:35.992] warehouse (0x89): 822 item(s): id 3 x1, id 5 x10000 stack, id 7 x10000 stack, id 9 x1, id 12 x1, id 13 x1, id 14 x1, id 15 x1, id 16 x1, id 17 x1, id 18 x1, id 19 x1, id 20 x10000 stack, id 22 x10000 stack, id 24 x1, id 25 x1, id 27 x1, id 28 x1, id 29 x1, id 31 x1, id 32 x1, id 33 x1, id 34 x1, id 35 x1, id 36 x1, id 37 x1, id 38 x1, id 39 x1, id 40 x1, id 41 x1, id 42 x1, id 43 x1, id 44 x1, id 45 x1, id 46 x1, id 47 x1, id 48 x1, id 49 x1, id 50 x10000 stack, id 51 x10000 stack
+[17:06:35.993] [MAPS] loaded 304 usable maps from C:\Users\23746\OneDrive\Рабочий стол\server\magic_list.json; Play rotates through the full list
+[17:06:35.994] [GAME] match server on 127.0.0.1:65002; Play -> all catalog maps; weapon context action -> shooting_range
+[17:06:36.005] UDP connreset protection: on
+[17:06:36.014] [MATCH PROFILE] player=Player mode=all overlay=[(7, 1069, 1, 599), (10, 126, 1, 100), (8, 323, 200, 293), (9, 1172, 50, 336)]
+[17:06:36.015] [MATCH] solo mode: Play sends lobby 0x83 sub 0x5B (kind 1, 15 bot(s)); the client runs the match, no match server, no observer, no snapshot
+[17:06:36.015] [MATCH] solo maps: 304 (filter 'none'), a random one on every Play
+[17:06:36.015] probe ready: TCP 127.0.0.1:65000  UDP 127.0.0.1:65001  stage=2  init messages=22
+[17:06:36.016] start the client with: -server=127.0.0.1:65000 -account_name=test -account_password=test -silent_login_client
+[17:07:08.578] === [TCP] connection from ('127.0.0.1', 56957) ===
+[17:07:08.579] [TCP] frame #0 size=407
+    0000  01 01 04 74 65 73 74 06 30 2e 34 37 62 32 02 72  ...test.0.47b2.r
+    0010  31 00 00 00 00 76 2a 54 b2 ff 0b 00 00 00 74 01  1....v*T......t.
+    0020  ff 74 01 4d 49 49 42 43 67 4b 43 41 51 45 41 75  .t.MIIBCgKCAQEAu
+    0030  58 6c 64 59 6e 73 44 6b 4b 43 6e 71 70 76 2f 4e  XldYnsDkKCnqpv/N
+    0040  6d 43 49 37 52 65 6d 59 55 6c 71 7a 75 45 48 35  mCI7RemYUlqzuEH5
+    0050  4f 58 76 4e 2b 2f 77 74 72 33 2b 66 77 2b 30 6a  OXvN+/wtr3+fw+0j
+    0060  6f 62 51 0d 0a 77 4b 41 52 53 48 76 61 6b 70 71  obQ..wKARSHvakpq
+    0070  54 47 78 34 33 6a 66 37 6a 31 49 62 6d 75 32 67  TGx43jf7j1Ibmu2g
+    0080  42 73 7a 2f 61 62 38 41 35 6a 4b 6e 59 47 4e 70  Bsz/ab8A5jKnYGNp
+    0090  66 67 51 5a 49 43 67 61 78 57 61 41 75 45 45 72  fgQZICgaxWaAuEEr
+    00a0  43 57 30 79 6b 0d 0a 6a 35 31 7a 34 4d 4b 37 49  CW0yk..j51z4MK7I
+    00b0  56 48 47 4a 51 66 6d 50 74 6e 2f 73 67 75 44 4b  VHGJQfmPtn/sguDK
+    00c0  47 36 2b 48 33 2f 55 37 4b 37 73 6a 5a 5a 53 6d  G6+H3/U7K7sjZZSm
+    00d0  68 64 64 63 32 2b 2b 35 30 32 2f 4f 71 30 46 72  hddc2++502/Oq0Fr
+    00e0  42 79 34 58 6b 45 76 0d 0a 64 38 6c 6d 4f 76 4b  By4XkEv..d8lmOvK
+    00f0  51 75 39 32 55 57 45 50 4c 31 46 49 44 64 4a 45  Qu92UWEPL1FIDdJE
+    0100  43 74 59 59 6f 38 48 55 41 78 30 4d 4b 32 62 77  CtYYo8HUAx0MK2bw
+    0110  74 6f 46 39 73 47 4f 79 64 4c 6a 33 36 62 6b 43  toF9sGOydLj36bkC
+    0120  56 6d 71 55 39 45 50 5a 47 0d 0a 70 6f 36 42 55  VmqU9EPZG..po6BU
+    0130  50 72 36 73 35 64 2f 35 4e 4b 7a 6c 4f 44 78 4b  Pr6s5d/5NKzlODxK
+    0140  67 59 33 6a 31 4c 76 41 33 79 53 70 55 54 69 42  gY3j1LvA3ySpUTiB
+    0150  41 66 4b 51 39 6d 37 57 59 62 71 6e 2f 2b 53 74  AfKQ9m7WYbqn/+St
+    0160  4f 6a 6b 47 62 45 56 79 47 47 6a 0d 0a 32 64 6a  OjkGbEVyGGj..2dj
+    0170  70 4b 75 66 52 76 34 4c 76 32 77 62 59 46 51 76  pKufRv4Lv2wbYFQv
+    0180  63 2b 34 59 49 68 36 5a 34 53 55 58 53 32 77 49  c+4YIh6Z4SUXS2wI
+    0190  44 41 51 41 42 0d 0a                             DAQAB..
+[17:07:08.580]   hello: login='test' client_version='0.47b2' tag='r1' trailing=00 00 00 00 76 2a 54 b2 ff 0b 00 00 00 74 01 ff 74 01 4d 49 49 42 43 67 4b 43 41 51 45 41 75 58 6c 64 59 6e 73 44 6b 4b 43 6e 71 70 76 2f 4e 6d 43 49 37 52 65 6d 59 55 6c 71 7a 75 45 48 35 4f 58 76 4e 2b 2f 77 74 72 33 2b 66 77 2b 30 6a 6f 62 51 0d 0a 77 4b 41 52 53 48 76 61 6b 70 71 54 47 78 34 33 6a 66 37 6a 31 49 62 6d 75 32 67 42 73 7a 2f 61 62 38 41 35 6a 4b 6e 59 47 4e 70 66 67 51 5a 49 43 67 61 78 57 61 41 75 45 45 72 43 57 30 79 6b 0d 0a 6a 35 31 7a 34 4d 4b 37 49 56 48 47 4a 51 66 6d 50 74 6e 2f 73 67 75 44 4b 47 36 2b 48 33 2f 55 37 4b 37 73 6a 5a 5a 53 6d 68 64 64 63 32 2b 2b 35 30 32 2f 4f 71 30 46 72 42 79 34 58 6b 45 76 0d 0a 64 38 6c 6d 4f 76 4b 51 75 39 32 55 57 45 50 4c 31 46 49 44 64 4a 45 43 74 59 59 6f 38 48 55 41 78 30 4d 4b 32 62 77 74 6f 46 39 73 47 4f 79 64 4c 6a 33 36 62 6b 43 56 6d 71 55 39 45 50 5a 47 0d 0a 70 6f 36 42 55 50 72 36 73 35 64 2f 35 4e 4b 7a 6c 4f 44 78 4b 67 59 33 6a 31 4c 76 41 33 79 53 70 55 54 69 42 41 66 4b 51 39 6d 37 57 59 62 71 6e 2f 2b 53 74 4f 6a 6b 47 62 45 56 79 47 47 6a 0d 0a 32 64 6a 70 4b 75 66 52 76 34 4c 76 32 77 62 59 46 51 76 63 2b 34 59 49 68 36 5a 34 53 55 58 53 32 77 49 44 41 51 41 42 0d 0a
+[17:07:08.580]   [PLAYER] captured lobby nickname 'test' for 127.0.0.1
+[17:07:08.581]   -> 0x0D request_secure_data (RSA-1024 pubkey, 140 bytes)
+[17:07:09.678] [TCP] frame #1 size=133
+    0000  02 80 00 00 00 73 19 c9 be ba 4a cb 68 56 80 20  .....s....J.hV. 
+    0010  da 7d 19 a1 f9 67 41 3b c4 44 4a 1d 83 36 34 3b  .}...gA;.DJ..64;
+    0020  07 6e 4c 12 de bc e5 42 da 2e 7a 71 b4 06 71 77  .nL....B..zq..qw
+    0030  30 da 08 67 68 47 cc 82 5f 1c c6 29 ea a4 71 fa  0..ghG.._..)..q.
+    0040  9a da da be 42 14 51 63 0c 2e a9 f5 27 e3 74 93  ....B.Qc....'.t.
+    0050  c6 1f e4 40 39 53 44 ac d1 cb 2d c6 88 86 c8 23  ...@9SD...-....#
+    0060  82 c1 5a 0f 83 0c b0 e7 fe c0 5f f5 d1 24 b1 29  ..Z......._..$.)
+    0070  31 04 d1 c3 17 5d e3 6a 99 ea d2 a3 cc ef d5 1f  1....].j........
+    0080  bf 18 d2 ff 81                                   .....
+[17:07:09.680]   credentials: decrypted OK (31 bytes): 20-byte value=c9b6e6786437112543c68c08f548dfe12ee13f7f login='test'
+[17:07:09.680]   -> 0x0B sign_in_success lobby=127.0.0.1:65001
+[17:07:09.946] [TCP] client closed after 2 frame(s)
+[17:07:09.946] === [TCP] closed ('127.0.0.1', 56957) ===
+[17:07:11.607] [UDP] #1 from ('127.0.0.1', 54180) len=11
+    0000  00 ff 04 2e 00 01 00 00 00 ff ff                 ...........
+[17:07:11.607]   client_seq=0 client_ack=511 bundled=False term=0x04 first_byte=0x2e payload_len=8
+[17:07:12.258] [UDP] #2 from ('127.0.0.1', 54180) len=4
+    0000  01 00 40 fc                                      ..@.
+[17:07:12.258]   client_seq=1 client_ack=0 bundled=False term=0x40 first_byte=0xfc payload_len=1
+[17:07:12.766] [UDP] #3 from ('127.0.0.1', 54180) len=33
+    0000  02 01 60 53 01 02 00 00 00 01 00 37 54 00 00 00  ..`S.......7T...
+    0010  00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00  ................
+    0020  00                                               .
+[17:07:12.766]   client_seq=2 client_ack=1 bundled=False term=0x60 first_byte=0x53 payload_len=30
+[17:07:12.766]   -> 0x80 connection_successful
+    0000  02 02 00 80 00 00 01 01 00 00 00 00 00 00 00 01  ................
+    0010  00 00 00 00 00 00 00 00 ff ff ff ff              ............
+[17:07:13.272] [UDP] #4 from ('127.0.0.1', 54180) len=286
+    0000  03 02 71 50 02 f6 27 32 36 31 30 30 2e 31 2e 61  ..qP..'26100.1.a
+    0010  6d 64 36 34 66 72 65 2e 67 65 5f 72 65 6c 65 61  md64fre.ge_relea
+    0020  73 65 2e 32 34 30 33 33 31 2d 31 34 33 35 bc 66  se.240331-1435.f
+    0030  00 00 19 04 ff ff 0c 41 75 74 68 65 6e 74 69 63  .......Authentic
+    0040  41 4d 44 2f 41 4d 44 20 52 79 7a 65 6e 20 35 20  AMD/AMD Ryzen 5 
+    0050  35 36 30 30 58 20 36 2d 43 6f 72 65 20 50 72 6f  5600X 6-Core Pro
+    0060  63 65 73 73 6f 72 20 20 20 20 20 20 20 20 20 20  cessor          
+    0070  20 20 20 0b 32 d8 fe ff fb 8b 17 f3 23 c0 20 ff     .2.......#. .
+    0080  fb d3 2f 75 0e 0c ff ff ff ff ff ff ff 00 80 00  ../u............
+    0090  00 80 0c 00 00 01 06 4e 56 49 44 49 41 1e 4e 56  .......NVIDIA.NV
+    00a0  49 44 49 41 20 4e 56 49 44 49 41 20 47 65 46 6f  IDIA NVIDIA GeFo
+    00b0  72 63 65 20 52 54 58 20 34 30 36 30 11 54 65 73  rce RTX 4060.Tes
+    00c0  6c 61 20 43 31 30 36 30 2f 4d 31 30 36 30 77 0c  la C1060/M1060w.
+    00d0  00 00 00 07 72 36 32 31 5f 30 32 fc 1f 00 00 00  ....r621_02.....
+    00e0  00 00 00 35 21 00 00 00 00 00 00 23 0a 00 00 00  ...5!......#....
+    00f0  0c 00 00 ff 2d 66 00 00 af 84 0e 00 4f 03 1a 00  ....-f......O...
+    0100  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
+    0110  00 00 00 00 00 00 00 01 ff 32 04 02 01 ff        .........2....
+[17:07:13.272]   client_seq=3 client_ack=2 bundled=True term=0x71 first_byte=0x50 payload_len=283
+[17:07:13.272]   ** client request after sign-in: first_byte=0x50 -- inspect this
+[17:07:13.778] [UDP] #5 from ('127.0.0.1', 54180) len=4
+    0000  04 03 78 fc                                      ..x.
+[17:07:13.778]   client_seq=4 client_ack=3 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:13.779]   init sequence scheduled
+[17:07:13.808] [INIT  1/22] op=0x87 uid=0 len=624 fragments=1
+[17:07:13.808]   sent (last datagram):
+    0000  05 04 00 87 00 00 04 74 65 73 74 00 01 00 00 00  .......test.....
+    0010  00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff  ................
+    0020  00 00 00 03 0d 00 01 01 00 00 00 09 50 72 6f 66  ............Prof
+    0030  69 6c 65 20 31 94 07 40 00 00 00 01 00 01 00 01  ile 1..@........
+    0040  00 02 00 01 00 03 00 28 00 04 00 32 00 05 00 01  .......(...2....
+    0050  00 06 00 01 00 3f 00 00 00 0d 01 00 03 02 0e 01  .....?..........
+    0060  00 01 02 0f 01 00 02 02 10 01 00 00 02 11 01 00  ................
+    0070  00 02 12 01 00 00 02 00 00 00 00 00 00 00 00 00  ................
+    0080  00 00 00 00 00 00 00 00 01 02 00 00 00 09 50 72  ..............Pr
+    0090  6f 66 69 6c 65 20 32 80 07 00 00 07 00 01 00 03  ofile 2.........
+    00a0  00 28 00 04 00 32 00 08 00 01 00 3f 00 00 00 0d  .(...2.....?....
+    00b0  01 00 03 02 0e 01 00 01 02 0f 01 00 02 02 10 01  ................
+    00c0  00 00 02 11 01 00 00 02 12 01 00 00 02 00 00 00  ................
+    00d0  00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 03  ................
+    00e0  00 00 00 09 50 72 6f 66 69 6c 65 20 33 80 07 00  ....Profile 3...
+    00f0  00 09 00 01 00 0a 00 c8 00 0b 00 32 00 0c 00 01  ...........2....
+    ... (371 more bytes)
+[17:07:13.839] [INIT  2/22] op=0x85 uid=1 len=3 fragments=1
+[17:07:13.839]   sent (last datagram):
+    0000  06 04 00 85 01 00                                ......
+[17:07:13.913] [INIT  3/22] op=0x89 uid=2 len=2024 fragments=3
+[17:07:13.913]   sent (last datagram):
+    0000  09 04 00 ff 89 02 02 35 68 70 0a 8e 1f ea 49 89  .......5hp....I.
+    0010  26 98 e0 ae a1 33 eb 58 d5 fc cd 6d 30 22 73 af  &....3.X...m0"s.
+    0020  de c1 81 48 c5 b0 8a dc a0 09 d5 25 fe 6c ff d8  ...H.......%.l..
+    0030  17 98 3b 0b 93 e9 63 ec f2 e7 df ce ee 4e 1b ff  ..;...c......N..
+    0040  ca 9a a4 4c 4b 11 b8 89 22 57 e3 67 c2 f1 4b af  ...LK..."W.g..K.
+    0050  f4 dd 4d 15 86 47 8a 66 11 a9 8e 5f a4 36 1e 6e  ..M..G.f..._.6.n
+    0060  09 31 a5 08 3f c1 d8 bb 51 d7 7c 63 9f 2b 86 3c  .1..?...Q.|c.+.<
+    0070  b1 42 18 af 57 cc f5 62 3e 31 52 49 88 02 d9 db  .B..W..b>1RI....
+    0080  66 01 18 b7 2a 63 ad 1b 98 ac a2 ea 93 6c 47 31  f...*c.......lG1
+    0090  29 21 2b 78 b8 11 01 0c 9e 98 b7 27 35 57 d0 57  )!+x.......'5W.W
+    00a0  e0 64 1c 82 06 de 16 3b a5 95 d0 e3 51 c1 21 a1  .d.....;....Q.!.
+    00b0  9f d7 2f 76 d5 b7 9b 0a 17 65 ca 78 5d 42 a1 6e  ../v.....e.x]B.n
+    00c0  ea 41 cf b7 13 bd 0b 46 01 09 98 be 90 83 4c 52  .A.....F......LR
+    00d0  12 2b 25 f5 e4 ac e1 84 6b 85 46 e8 78 ec 53 25  .+%.....k.F.x.S%
+    00e0  61 80 06 d9 00                                   a....
+[17:07:13.949] [INIT  4/22] op=0x8b uid=3 len=30 fragments=1
+[17:07:13.949]   sent (last datagram):
+    0000  0a 04 00 8b 03 40 42 0f 00 40 42 0f 00 00 00 00  .....@B..@B.....
+    0010  00 40 42 0f 00 00 00 00 00 00 00 00 00 00 00 00  .@B.............
+    0020  00                                               .
+[17:07:13.981] [INIT  5/22] op=0x8f uid=4 len=8 fragments=1
+[17:07:13.981]   sent (last datagram):
+    0000  0b 04 00 8f 04 00 04 74 65 73 74                 .......test
+[17:07:14.012] [INIT  6/22] op=0x9d uid=5 len=14 fragments=1
+[17:07:14.012]   sent (last datagram):
+    0000  0c 04 00 9d 05 01 20 04 00 00 00 00 00 00 01 00  ...... .........
+    0010  00                                               .
+[17:07:14.043] [INIT  7/22] op=0x92 uid=6 len=17 fragments=1
+[17:07:14.044]   sent (last datagram):
+    0000  0d 04 00 92 06 00 00 00 00 00 00 00 00 00 00 00  ................
+    0010  00 00 00 00                                      ....
+[17:07:14.285] [UDP] #6 from ('127.0.0.1', 54180) len=5
+    0000  05 0d ff fc 78                                   ....x
+[17:07:14.285]   client_seq=5 client_ack=13 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:14.295] [INIT  8/22] op=0xb0 uid=7 len=5 fragments=1
+[17:07:14.296]   sent (last datagram):
+    0000  0f 05 00 b0 07 06 00 00                          ........
+[17:07:14.546] [INIT  9/22] op=0xb0 uid=8 len=5 fragments=1
+[17:07:14.547]   sent (last datagram):
+    0000  10 05 00 b0 08 06 00 00                          ........
+[17:07:14.785] [UDP] #7 from ('127.0.0.1', 54180) len=4
+    0000  06 10 78 fc                                      ..x.
+[17:07:14.786]   client_seq=6 client_ack=16 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:14.799] [INIT 10/22] op=0xb0 uid=9 len=5 fragments=1
+[17:07:14.799]   sent (last datagram):
+    0000  12 06 00 b0 09 06 00 00                          ........
+[17:07:14.830] [INIT 11/22] op=0xac uid=10 len=10 fragments=1
+[17:07:14.830]   sent (last datagram):
+    0000  13 06 00 ac 10 0e 00 00 00 00 00 00 00           .............
+[17:07:14.865] [INIT 12/22] op=0x8a uid=10 len=801 fragments=1
+[17:07:14.865]   sent (last datagram):
+    0000  14 06 00 8a 0a 00 00 e0 19 af 03 15 6c 00 32 00  ............l.2.
+    0010  30 18 10 04 80 00 e6 c7 58 38 06 19 f6 ca 2c ee  0.......X8....,.
+    0020  e2 9c 5c d4 79 f1 b7 37 69 c0 6c 9f f5 06 86 84  ..\.y..7i.l.....
+    0030  cd 57 7a f4 73 20 fc 08 76 87 8d 71 f8 a3 b9 80  .Wz.s ..v..q....
+    0040  30 9b 14 17 10 b3 a4 9c e5 8c fa 69 5c 1c 0f 7c  0..........i\..|
+    0050  86 9d 88 6f ee 9f cf fe c9 31 94 82 cd a9 1a 5f  ...o.....1....._
+    0060  6f 88 2a 8f 9f 0e cf cf 44 62 be 45 67 45 14 80  o.*.....Db.EgE..
+    0070  b4 79 29 94 1b 0f 07 e4 46 7f eb f2 d1 5c f8 37  .y).....F....\.7
+    0080  af f1 aa 6b 0b 39 db a6 0b b1 24 63 87 4b fb 2a  ...k.9....$c.K.*
+    0090  5f 2c 05 a3 5f 71 32 d8 32 bb 86 2c 31 e6 34 f6  _,.._q2.2..,1.4.
+    00a0  6c 80 2f 78 9b 26 be 1b 6f 99 25 5a 07 96 f8 64  l./x.&..o.%Z...d
+    00b0  17 b5 8b 55 7f a1 03 e1 70 fc 02 ea 57 62 f9 7f  ...U....p...Wb..
+    00c0  fe 88 bd a9 b0 8d bd fb 88 6c 42 88 86 59 cc 11  .........lB..Y..
+    00d0  b9 1f 48 03 dc 10 73 84 da 98 3a 87 ea 99 b4 4e  ..H...s...:....N
+    00e0  b5 99 98 d5 60 ed 56 47 af 31 cb 37 80 be 5f 49  ....`.VG.1.7.._I
+    00f0  d3 03 15 c2 9b 72 fe 06 ca 5b 2f f3 57 50 5f 81  .....r...[/.WP_.
+    ... (548 more bytes)
+[17:07:14.893] [INIT 13/22] op=0x8d uid=11 len=47 fragments=1
+[17:07:14.894]   sent (last datagram):
+    0000  15 06 00 8d 0b e8 03 00 00 e8 03 00 00 e8 03 00  ................
+    0010  00 00 00 00 00 e8 03 00 00 e8 03 00 00 00 00 80  ................
+    0020  3f 00 00 80 3f 00 00 80 3f 00 00 80 3f 01 00 00  ?...?...?...?...
+    0030  00 00                                            ..
+[17:07:14.924] [INIT 14/22] op=0x96 uid=12 len=3 fragments=1
+[17:07:14.924]   sent (last datagram):
+    0000  16 06 00 96 0c 0f                                ......
+[17:07:14.956] [INIT 15/22] op=0x8e uid=13 len=65 fragments=1
+[17:07:14.956]   sent (last datagram):
+    0000  17 06 00 8e 0d 05 00 00 00 00 00 00 00 00 00 00  ................
+    0010  00 00 01 00 00 00 00 00 00 00 40 7e 05 00 02 00  ..........@~....
+    0020  00 00 00 00 00 00 40 7e 05 00 03 00 00 00 00 00  ......@~........
+    0030  00 00 40 7e 05 00 04 00 00 00 00 00 00 00 40 7e  ..@~..........@~
+    0040  05 00 01 00                                      ....
+[17:07:14.987] [INIT 16/22] op=0x8c uid=14 len=16 fragments=1
+[17:07:14.987]   sent (last datagram):
+    0000  18 06 00 8c 0e 64 00 00 00 00 00 00 00 00 00 00  .....d..........
+    0010  00 00 00                                         ...
+[17:07:15.018] [INIT 17/22] op=0x91 uid=15 len=6 fragments=1
+[17:07:15.018]   sent (last datagram):
+    0000  19 06 00 91 0f 00 00 00 00                       .........
+[17:07:15.049] [INIT 18/22] op=0x94 uid=16 len=16 fragments=1
+[17:07:15.049]   sent (last datagram):
+    0000  1a 06 00 94 10 00 00 00 00 00 00 00 00 00 00 00  ................
+    0010  00 00 00                                         ...
+[17:07:15.120] [INIT 19/22] op=0x89 uid=17 len=2024 fragments=3
+[17:07:15.120]   sent (last datagram):
+    0000  1d 06 00 ff 89 11 02 35 68 70 0a 8e 1f ea 49 89  .......5hp....I.
+    0010  26 98 e0 ae a1 33 eb 58 d5 fc cd 6d 30 22 73 af  &....3.X...m0"s.
+    0020  de c1 81 48 c5 b0 8a dc a0 09 d5 25 fe 6c ff d8  ...H.......%.l..
+    0030  17 98 3b 0b 93 e9 63 ec f2 e7 df ce ee 4e 1b ff  ..;...c......N..
+    0040  ca 9a a4 4c 4b 11 b8 89 22 57 e3 67 c2 f1 4b af  ...LK..."W.g..K.
+    0050  f4 dd 4d 15 86 47 8a 66 11 a9 8e 5f a4 36 1e 6e  ..M..G.f..._.6.n
+    0060  09 31 a5 08 3f c1 d8 bb 51 d7 7c 63 9f 2b 86 3c  .1..?...Q.|c.+.<
+    0070  b1 42 18 af 57 cc f5 62 3e 31 52 49 88 02 d9 db  .B..W..b>1RI....
+    0080  66 01 18 b7 2a 63 ad 1b 98 ac a2 ea 93 6c 47 31  f...*c.......lG1
+    0090  29 21 2b 78 b8 11 01 0c 9e 98 b7 27 35 57 d0 57  )!+x.......'5W.W
+    00a0  e0 64 1c 82 06 de 16 3b a5 95 d0 e3 51 c1 21 a1  .d.....;....Q.!.
+    00b0  9f d7 2f 76 d5 b7 9b 0a 17 65 ca 78 5d 42 a1 6e  ../v.....e.x]B.n
+    00c0  ea 41 cf b7 13 bd 0b 46 01 09 98 be 90 83 4c 52  .A.....F......LR
+    00d0  12 2b 25 f5 e4 ac e1 84 6b 85 46 e8 78 ec 53 25  .+%.....k.F.x.S%
+    00e0  61 80 06 d9 00                                   a....
+[17:07:15.161] [INIT 20/22] op=0x87 uid=18 len=624 fragments=1
+[17:07:15.161]   sent (last datagram):
+    0000  1e 06 00 87 12 00 04 74 65 73 74 00 01 00 00 00  .......test.....
+    0010  00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff  ................
+    0020  00 00 00 03 0d 00 01 01 00 00 00 09 50 72 6f 66  ............Prof
+    0030  69 6c 65 20 31 94 07 40 00 00 00 01 00 01 00 01  ile 1..@........
+    0040  00 02 00 01 00 03 00 28 00 04 00 32 00 05 00 01  .......(...2....
+    0050  00 06 00 01 00 3f 00 00 00 0d 01 00 03 02 0e 01  .....?..........
+    0060  00 01 02 0f 01 00 02 02 10 01 00 00 02 11 01 00  ................
+    0070  00 02 12 01 00 00 02 00 00 00 00 00 00 00 00 00  ................
+    0080  00 00 00 00 00 00 00 00 01 02 00 00 00 09 50 72  ..............Pr
+    0090  6f 66 69 6c 65 20 32 80 07 00 00 07 00 01 00 03  ofile 2.........
+    00a0  00 28 00 04 00 32 00 08 00 01 00 3f 00 00 00 0d  .(...2.....?....
+    00b0  01 00 03 02 0e 01 00 01 02 0f 01 00 02 02 10 01  ................
+    00c0  00 00 02 11 01 00 00 02 12 01 00 00 02 00 00 00  ................
+    00d0  00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 03  ................
+    00e0  00 00 00 09 50 72 6f 66 69 6c 65 20 33 80 07 00  ....Profile 3...
+    00f0  00 09 00 01 00 0a 00 c8 00 0b 00 32 00 0c 00 01  ...........2....
+    ... (371 more bytes)
+[17:07:15.191] [INIT 21/22] op=0x94 uid=19 len=16 fragments=1
+[17:07:15.191]   sent (last datagram):
+    0000  1f 06 00 94 13 00 00 00 00 00 00 00 00 00 00 00  ................
+    0010  00 00 00                                         ...
+[17:07:15.222] [INIT 22/22] op=0xae uid=20 len=6 fragments=1
+[17:07:15.223]   sent (last datagram):
+    0000  20 06 00 ae 14 00 00 00 00                        ........
+[17:07:15.223] [INIT] sequence complete (client is now in the lobby, or has stalled)
+[17:07:15.355] [UDP] #8 from ('127.0.0.1', 54180) len=6
+    0000  07 20 ff fc 78 ff                                . ..x.
+[17:07:15.355]   client_seq=7 client_ack=32 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:15.864] [UDP] #9 from ('127.0.0.1', 54180) len=10
+    0000  08 21 78 48 05 02 01 00 00 00                    .!xH......
+[17:07:15.864]   client_seq=8 client_ack=33 bundled=False term=0x78 first_byte=0x48 payload_len=7
+[17:07:15.864]   ** client request after sign-in: first_byte=0x48 -- inspect this
+[17:07:15.866] [PROFILE] selected profile 1 from 0x48 48 05 02 01 00 00 00
+[17:07:16.374] [UDP] #10 from ('127.0.0.1', 54180) len=4
+    0000  09 23 78 fc                                      .#x.
+[17:07:16.374]   client_seq=9 client_ack=35 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:16.874] [UDP] #11 from ('127.0.0.1', 54180) len=4
+    0000  0a 24 78 fc                                      .$x.
+[17:07:16.874]   client_seq=10 client_ack=36 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:17.399] [UDP] #12 from ('127.0.0.1', 54180) len=4
+    0000  0b 25 78 fc                                      .%x.
+[17:07:17.400]   client_seq=11 client_ack=37 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:17.910] [UDP] #13 from ('127.0.0.1', 54180) len=4
+    0000  0c 26 78 fc                                      .&x.
+[17:07:17.910]   client_seq=12 client_ack=38 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:18.417] [UDP] #14 from ('127.0.0.1', 54180) len=4
+    0000  0d 27 78 fc                                      .'x.
+[17:07:18.417]   client_seq=13 client_ack=39 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:18.928] [UDP] #15 from ('127.0.0.1', 54180) len=4
+    0000  0e 28 78 fc                                      .(x.
+[17:07:18.928]   client_seq=14 client_ack=40 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:19.438] [UDP] #16 from ('127.0.0.1', 54180) len=4
+    0000  0f 29 78 fc                                      .)x.
+[17:07:19.438]   client_seq=15 client_ack=41 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:19.941] [UDP] #17 from ('127.0.0.1', 54180) len=4
+    0000  10 2a 78 fc                                      .*x.
+[17:07:19.941]   client_seq=16 client_ack=42 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:20.447] [UDP] #18 from ('127.0.0.1', 54180) len=4
+    0000  11 2b 78 fc                                      .+x.
+[17:07:20.447]   client_seq=17 client_ack=43 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:20.948] [UDP] #19 from ('127.0.0.1', 54180) len=4
+    0000  12 2c 78 fc                                      .,x.
+[17:07:20.949]   client_seq=18 client_ack=44 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:21.448] [UDP] #20 from ('127.0.0.1', 54180) len=4
+    0000  13 2d 78 fc                                      .-x.
+[17:07:21.449]   client_seq=19 client_ack=45 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:21.949] [UDP] #21 from ('127.0.0.1', 54180) len=4
+    0000  14 2e 78 fc                                      ..x.
+[17:07:21.949]   client_seq=20 client_ack=46 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:22.458] [UDP] #22 from ('127.0.0.1', 54180) len=4
+    0000  15 2f 78 fc                                      ./x.
+[17:07:22.458]   client_seq=21 client_ack=47 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:22.962] [UDP] #23 from ('127.0.0.1', 54180) len=4
+    0000  16 30 78 fc                                      .0x.
+[17:07:22.962]   client_seq=22 client_ack=48 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:23.470] [UDP] #24 from ('127.0.0.1', 54180) len=4
+    0000  17 31 78 fc                                      .1x.
+[17:07:23.470]   client_seq=23 client_ack=49 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:23.977] [UDP] #25 from ('127.0.0.1', 54180) len=4
+    0000  18 32 78 fc                                      .2x.
+[17:07:23.977]   client_seq=24 client_ack=50 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:24.482] [UDP] #26 from ('127.0.0.1', 54180) len=4
+    0000  19 33 78 fc                                      .3x.
+[17:07:24.482]   client_seq=25 client_ack=51 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:24.991] [UDP] #27 from ('127.0.0.1', 54180) len=4
+    0000  1a 34 78 fc                                      .4x.
+[17:07:24.991]   client_seq=26 client_ack=52 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:25.502] [UDP] #28 from ('127.0.0.1', 54180) len=4
+    0000  1b 35 78 fc                                      .5x.
+[17:07:25.502]   client_seq=27 client_ack=53 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:26.004] [UDP] #29 from ('127.0.0.1', 54180) len=4
+    0000  1c 36 78 fc                                      .6x.
+[17:07:26.004]   client_seq=28 client_ack=54 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:26.510] [UDP] #30 from ('127.0.0.1', 54180) len=4
+    0000  1d 37 78 fc                                      .7x.
+[17:07:26.510]   client_seq=29 client_ack=55 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:27.010] [UDP] #31 from ('127.0.0.1', 54180) len=4
+    0000  1e 38 78 fc                                      .8x.
+[17:07:27.011]   client_seq=30 client_ack=56 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:27.515] [UDP] #32 from ('127.0.0.1', 54180) len=4
+    0000  1f 39 78 fc                                      .9x.
+[17:07:27.516]   client_seq=31 client_ack=57 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:28.046] [UDP] #33 from ('127.0.0.1', 54180) len=4
+    0000  20 3a 78 fc                                       :x.
+[17:07:28.046]   client_seq=32 client_ack=58 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:28.548] [UDP] #34 from ('127.0.0.1', 54180) len=4
+    0000  21 3b 78 fc                                      !;x.
+[17:07:28.548]   client_seq=33 client_ack=59 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:29.049] [UDP] #35 from ('127.0.0.1', 54180) len=4
+    0000  22 3c 78 fc                                      "<x.
+[17:07:29.049]   client_seq=34 client_ack=60 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:29.551] [UDP] #36 from ('127.0.0.1', 54180) len=4
+    0000  23 3d 78 fc                                      #=x.
+[17:07:29.552]   client_seq=35 client_ack=61 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:30.061] [UDP] #37 from ('127.0.0.1', 54180) len=4
+    0000  24 3e 78 fc                                      $>x.
+[17:07:30.061]   client_seq=36 client_ack=62 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:30.568] [UDP] #38 from ('127.0.0.1', 54180) len=4
+    0000  25 3f 78 fc                                      %?x.
+[17:07:30.568]   client_seq=37 client_ack=63 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:31.075] [UDP] #39 from ('127.0.0.1', 54180) len=4
+    0000  26 40 78 fc                                      &@x.
+[17:07:31.075]   client_seq=38 client_ack=64 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:31.579] [UDP] #40 from ('127.0.0.1', 54180) len=4
+    0000  27 41 78 fc                                      'Ax.
+[17:07:31.579]   client_seq=39 client_ack=65 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:32.078] [UDP] #41 from ('127.0.0.1', 54180) len=4
+    0000  28 42 78 fc                                      (Bx.
+[17:07:32.078]   client_seq=40 client_ack=66 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:32.581] [UDP] #42 from ('127.0.0.1', 54180) len=4
+    0000  29 43 78 fc                                      )Cx.
+[17:07:32.581]   client_seq=41 client_ack=67 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:33.085] [UDP] #43 from ('127.0.0.1', 54180) len=4
+    0000  2a 44 78 fc                                      *Dx.
+[17:07:33.085]   client_seq=42 client_ack=68 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:33.585] [UDP] #44 from ('127.0.0.1', 54180) len=4
+    0000  2b 45 78 fc                                      +Ex.
+[17:07:33.585]   client_seq=43 client_ack=69 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:34.085] [UDP] #45 from ('127.0.0.1', 54180) len=4
+    0000  2c 46 78 fc                                      ,Fx.
+[17:07:34.085]   client_seq=44 client_ack=70 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:34.584] [UDP] #46 from ('127.0.0.1', 54180) len=11
+    0000  2d 47 78 45 06 07 05 00 00 00 00                 -GxE.......
+[17:07:34.584]   client_seq=45 client_ack=71 bundled=False term=0x78 first_byte=0x45 payload_len=8
+[17:07:34.584]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[17:07:35.093] [UDP] #47 from ('127.0.0.1', 54180) len=4
+    0000  2e 48 78 fc                                      .Hx.
+[17:07:35.094]   client_seq=46 client_ack=72 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:35.600] [UDP] #48 from ('127.0.0.1', 54180) len=4
+    0000  2f 49 78 fc                                      /Ix.
+[17:07:35.600]   client_seq=47 client_ack=73 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:36.101] [UDP] #49 from ('127.0.0.1', 54180) len=4
+    0000  30 4a 78 fc                                      0Jx.
+[17:07:36.101]   client_seq=48 client_ack=74 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:36.603] [UDP] #50 from ('127.0.0.1', 54180) len=4
+    0000  31 4b 78 fc                                      1Kx.
+[17:07:36.603]   client_seq=49 client_ack=75 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:37.103] [UDP] #51 from ('127.0.0.1', 54180) len=4
+    0000  32 4c 78 fc                                      2Lx.
+[17:07:37.103]   client_seq=50 client_ack=76 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:37.611] [UDP] #52 from ('127.0.0.1', 54180) len=4
+    0000  33 4d 78 fc                                      3Mx.
+[17:07:37.612]   client_seq=51 client_ack=77 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:38.116] [UDP] #53 from ('127.0.0.1', 54180) len=4
+    0000  34 4e 78 fc                                      4Nx.
+[17:07:38.116]   client_seq=52 client_ack=78 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:38.617] [UDP] #54 from ('127.0.0.1', 54180) len=4
+    0000  35 4f 78 fc                                      5Ox.
+[17:07:38.617]   client_seq=53 client_ack=79 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:39.129] [UDP] #55 from ('127.0.0.1', 54180) len=4
+    0000  36 50 78 fc                                      6Px.
+[17:07:39.129]   client_seq=54 client_ack=80 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:39.628] [UDP] #56 from ('127.0.0.1', 54180) len=4
+    0000  37 51 78 fc                                      7Qx.
+[17:07:39.629]   client_seq=55 client_ack=81 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:40.132] [UDP] #57 from ('127.0.0.1', 54180) len=4
+    0000  38 52 78 fc                                      8Rx.
+[17:07:40.133]   client_seq=56 client_ack=82 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:40.637] [UDP] #58 from ('127.0.0.1', 54180) len=4
+    0000  39 53 78 fc                                      9Sx.
+[17:07:40.637]   client_seq=57 client_ack=83 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:41.142] [UDP] #59 from ('127.0.0.1', 54180) len=4
+    0000  3a 54 78 fc                                      :Tx.
+[17:07:41.142]   client_seq=58 client_ack=84 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:41.651] [UDP] #60 from ('127.0.0.1', 54180) len=4
+    0000  3b 55 78 fc                                      ;Ux.
+[17:07:41.651]   client_seq=59 client_ack=85 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:42.157] [UDP] #61 from ('127.0.0.1', 54180) len=4
+    0000  3c 56 78 fc                                      <Vx.
+[17:07:42.158]   client_seq=60 client_ack=86 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:42.665] [UDP] #62 from ('127.0.0.1', 54180) len=4
+    0000  3d 57 78 fc                                      =Wx.
+[17:07:42.665]   client_seq=61 client_ack=87 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:43.165] [UDP] #63 from ('127.0.0.1', 54180) len=4
+    0000  3e 58 78 fc                                      >Xx.
+[17:07:43.166]   client_seq=62 client_ack=88 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:43.670] [UDP] #64 from ('127.0.0.1', 54180) len=14
+    0000  3f 59 78 46 07 01 0b 00 00 00 01 00 00 00        ?YxF..........
+[17:07:43.670]   client_seq=63 client_ack=89 bundled=False term=0x78 first_byte=0x46 payload_len=11
+[17:07:43.670]   ** client request after sign-in: first_byte=0x46 -- inspect this
+[17:07:44.174] [UDP] #65 from ('127.0.0.1', 54180) len=4
+    0000  40 5a 78 fc                                      @Zx.
+[17:07:44.175]   client_seq=64 client_ack=90 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:44.676] [UDP] #66 from ('127.0.0.1', 54180) len=4
+    0000  41 5b 78 fc                                      A[x.
+[17:07:44.676]   client_seq=65 client_ack=91 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:45.181] [UDP] #67 from ('127.0.0.1', 54180) len=4
+    0000  42 5c 78 fc                                      B\x.
+[17:07:45.181]   client_seq=66 client_ack=92 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:45.688] [UDP] #68 from ('127.0.0.1', 54180) len=4
+    0000  43 5d 78 fc                                      C]x.
+[17:07:45.689]   client_seq=67 client_ack=93 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:46.193] [UDP] #69 from ('127.0.0.1', 54180) len=4
+    0000  44 5e 78 fc                                      D^x.
+[17:07:46.193]   client_seq=68 client_ack=94 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:46.696] [UDP] #70 from ('127.0.0.1', 54180) len=4
+    0000  45 5f 78 fc                                      E_x.
+[17:07:46.696]   client_seq=69 client_ack=95 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:47.204] [UDP] #71 from ('127.0.0.1', 54180) len=4
+    0000  46 60 78 fc                                      F`x.
+[17:07:47.204]   client_seq=70 client_ack=96 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:47.713] [UDP] #72 from ('127.0.0.1', 54180) len=4
+    0000  47 61 78 fc                                      Gax.
+[17:07:47.714]   client_seq=71 client_ack=97 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:48.223] [UDP] #73 from ('127.0.0.1', 54180) len=4
+    0000  48 62 78 fc                                      Hbx.
+[17:07:48.223]   client_seq=72 client_ack=98 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:48.731] [UDP] #74 from ('127.0.0.1', 54180) len=4
+    0000  49 63 78 fc                                      Icx.
+[17:07:48.731]   client_seq=73 client_ack=99 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:49.245] [UDP] #75 from ('127.0.0.1', 54180) len=4
+    0000  4a 64 78 fc                                      Jdx.
+[17:07:49.245]   client_seq=74 client_ack=100 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:49.754] [UDP] #76 from ('127.0.0.1', 54180) len=4
+    0000  4b 65 78 fc                                      Kex.
+[17:07:49.754]   client_seq=75 client_ack=101 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:50.262] [UDP] #77 from ('127.0.0.1', 54180) len=4
+    0000  4c 66 78 fc                                      Lfx.
+[17:07:50.262]   client_seq=76 client_ack=102 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:50.762] [UDP] #78 from ('127.0.0.1', 54180) len=4
+    0000  4d 67 78 fc                                      Mgx.
+[17:07:50.762]   client_seq=77 client_ack=103 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:51.292] [UDP] #79 from ('127.0.0.1', 54180) len=4
+    0000  4e 68 78 fc                                      Nhx.
+[17:07:51.292]   client_seq=78 client_ack=104 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:51.795] [UDP] #80 from ('127.0.0.1', 54180) len=4
+    0000  4f 69 78 fc                                      Oix.
+[17:07:51.795]   client_seq=79 client_ack=105 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:52.301] [UDP] #81 from ('127.0.0.1', 54180) len=4
+    0000  50 6a 78 fc                                      Pjx.
+[17:07:52.301]   client_seq=80 client_ack=106 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:52.807] [UDP] #82 from ('127.0.0.1', 54180) len=4
+    0000  51 6b 78 fc                                      Qkx.
+[17:07:52.807]   client_seq=81 client_ack=107 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:53.307] [UDP] #83 from ('127.0.0.1', 54180) len=4
+    0000  52 6c 78 fc                                      Rlx.
+[17:07:53.308]   client_seq=82 client_ack=108 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:53.814] [UDP] #84 from ('127.0.0.1', 54180) len=4
+    0000  53 6d 78 fc                                      Smx.
+[17:07:53.814]   client_seq=83 client_ack=109 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:54.316] [UDP] #85 from ('127.0.0.1', 54180) len=4
+    0000  54 6e 78 fc                                      Tnx.
+[17:07:54.317]   client_seq=84 client_ack=110 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:54.824] [UDP] #86 from ('127.0.0.1', 54180) len=4
+    0000  55 6f 78 fc                                      Uox.
+[17:07:54.824]   client_seq=85 client_ack=111 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:55.334] [UDP] #87 from ('127.0.0.1', 54180) len=4
+    0000  56 70 78 fc                                      Vpx.
+[17:07:55.334]   client_seq=86 client_ack=112 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:55.840] [UDP] #88 from ('127.0.0.1', 54180) len=4
+    0000  57 71 78 fc                                      Wqx.
+[17:07:55.840]   client_seq=87 client_ack=113 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:56.348] [UDP] #89 from ('127.0.0.1', 54180) len=4
+    0000  58 72 78 fc                                      Xrx.
+[17:07:56.348]   client_seq=88 client_ack=114 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:56.881] [UDP] #90 from ('127.0.0.1', 54180) len=4
+    0000  59 73 78 fc                                      Ysx.
+[17:07:56.881]   client_seq=89 client_ack=115 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:57.385] [UDP] #91 from ('127.0.0.1', 54180) len=4
+    0000  5a 74 78 fc                                      Ztx.
+[17:07:57.385]   client_seq=90 client_ack=116 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:57.895] [UDP] #92 from ('127.0.0.1', 54180) len=4
+    0000  5b 75 78 fc                                      [ux.
+[17:07:57.895]   client_seq=91 client_ack=117 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:58.417] [UDP] #93 from ('127.0.0.1', 54180) len=99
+    0000  5c 76 78 45 08 00 01 00 00 00 05 0b 02 00 00 b8  \vxE............
+    0010  03 64 07 01 00 00 00 01 00 00 00 33 00 00 00 33  .d.........3...3
+    0020  00 08 64 28 00 00 00 00 00 00 00 a8 04 00 00 a8  ..d(............
+    0030  04 09 64 32 00 00 00 00 00 00 00 51 00 00 00 51  ..d2.......Q...Q
+    0040  00 64 08 78 00 00 00 ff ff ff ff a8 04 00 00 a8  .d.x............
+    0050  04 64 09 32 00 00 00 ff ff ff ff 03 00 00 00 01  .d.2............
+    0060  00 00 00                                         ...
+[17:07:58.418]   client_seq=92 client_ack=118 bundled=False term=0x78 first_byte=0x45 payload_len=96
+[17:07:58.418]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[17:07:58.418]   equipment request (profile 1): inst 523 id 952 slot 100 -> 7 qty 1; inst 51 id 51 slot 8 -> 100 qty 40; inst 1192 id 1192 slot 9 -> 100 qty 50; inst 81 id 81 slot 100 -> 8 qty 120; inst 1192 id 1192 slot 100 -> 9 qty 50
+[17:07:58.419]   equipment now: slot 2 = id 31 x1, slot 4 = id 45 x1, slot 7 = id 952 x1, slot 8 = id 81 x120, slot 9 = id 1192 x50, slot 10 = id 1162 x1, slot 22 = id 1296 x1
+[17:07:58.421]   -> 0x87 equipment revision=96cc7b8c (local model cache refresh)
+[17:07:58.936] [UDP] #94 from ('127.0.0.1', 54180) len=4
+    0000  5d 78 78 fc                                      ]xx.
+[17:07:58.937]   client_seq=93 client_ack=120 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:59.444] [UDP] #95 from ('127.0.0.1', 54180) len=4
+    0000  5e 79 78 fc                                      ^yx.
+[17:07:59.445]   client_seq=94 client_ack=121 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:07:59.950] [UDP] #96 from ('127.0.0.1', 54180) len=4
+    0000  5f 7a 78 fc                                      _zx.
+[17:07:59.950]   client_seq=95 client_ack=122 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:00.453] [UDP] #97 from ('127.0.0.1', 54180) len=4
+    0000  60 7b 78 fc                                      `{x.
+[17:08:00.453]   client_seq=96 client_ack=123 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:00.960] [UDP] #98 from ('127.0.0.1', 54180) len=4
+    0000  61 7c 78 fc                                      a|x.
+[17:08:00.961]   client_seq=97 client_ack=124 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:01.460] [UDP] #99 from ('127.0.0.1', 54180) len=4
+    0000  62 7d 78 fc                                      b}x.
+[17:08:01.460]   client_seq=98 client_ack=125 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:01.965] [UDP] #100 from ('127.0.0.1', 54180) len=4
+    0000  63 7e 78 fc                                      c~x.
+[17:08:01.965]   client_seq=99 client_ack=126 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:02.474] [UDP] #101 from ('127.0.0.1', 54180) len=4
+    0000  64 7f 78 fc                                      d.x.
+[17:08:02.474]   client_seq=100 client_ack=127 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:02.976] [UDP] #102 from ('127.0.0.1', 54180) len=99
+    0000  65 80 78 45 09 00 01 00 00 00 05 04 03 00 00 f8  e.xE............
+    0010  04 64 07 01 00 00 00 01 00 00 00 51 00 00 00 51  .d.........Q...Q
+    0020  00 08 64 78 00 00 00 00 00 00 00 a8 04 00 00 a8  ..dx............
+    0030  04 09 64 32 00 00 00 00 00 00 00 33 00 00 00 33  ..d2.......3...3
+    0040  00 64 08 28 00 00 00 ff ff ff ff a8 04 00 00 a8  .d.(............
+    0050  04 64 09 32 00 00 00 ff ff ff ff 03 00 00 00 02  .d.2............
+    0060  00 00 00                                         ...
+[17:08:02.976]   client_seq=101 client_ack=128 bundled=False term=0x78 first_byte=0x45 payload_len=96
+[17:08:02.977]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[17:08:02.977]   equipment request (profile 1): inst 772 id 1272 slot 100 -> 7 qty 1; inst 81 id 81 slot 8 -> 100 qty 120; inst 1192 id 1192 slot 9 -> 100 qty 50; inst 51 id 51 slot 100 -> 8 qty 40; inst 1192 id 1192 slot 100 -> 9 qty 50
+[17:08:02.978]   equipment now: slot 2 = id 31 x1, slot 4 = id 45 x1, slot 7 = id 1272 x1, slot 8 = id 51 x40, slot 9 = id 1192 x50, slot 10 = id 1162 x1, slot 22 = id 1296 x1
+[17:08:02.979]   -> 0x87 equipment revision=65b28c1c (local model cache refresh)
+[17:08:03.482] [UDP] #103 from ('127.0.0.1', 54180) len=4
+    0000  66 82 78 fc                                      f.x.
+[17:08:03.482]   client_seq=102 client_ack=130 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:03.991] [UDP] #104 from ('127.0.0.1', 54180) len=4
+    0000  67 83 78 fc                                      g.x.
+[17:08:03.991]   client_seq=103 client_ack=131 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:04.494] [UDP] #105 from ('127.0.0.1', 54180) len=4
+    0000  68 84 78 fc                                      h.x.
+[17:08:04.494]   client_seq=104 client_ack=132 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:05.002] [UDP] #106 from ('127.0.0.1', 54180) len=4
+    0000  69 85 78 fc                                      i.x.
+[17:08:05.003]   client_seq=105 client_ack=133 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:05.512] [UDP] #107 from ('127.0.0.1', 54180) len=4
+    0000  6a 86 78 fc                                      j.x.
+[17:08:05.512]   client_seq=106 client_ack=134 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:06.015] [UDP] #108 from ('127.0.0.1', 54180) len=4
+    0000  6b 87 78 fc                                      k.x.
+[17:08:06.016]   client_seq=107 client_ack=135 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:06.519] [UDP] #109 from ('127.0.0.1', 54180) len=35
+    0000  6c 88 78 45 0a 00 01 00 00 00 01 13 03 00 00 07  l.xE............
+    0010  05 64 15 01 00 00 00 01 00 00 00 03 00 00 00 03  .d..............
+    0020  00 00 00                                         ...
+[17:08:06.520]   client_seq=108 client_ack=136 bundled=False term=0x78 first_byte=0x45 payload_len=32
+[17:08:06.520]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[17:08:06.520]   equipment request (profile 1): inst 787 id 1287 slot 100 -> 21 qty 1
+[17:08:06.521]   equipment now: slot 2 = id 31 x1, slot 4 = id 45 x1, slot 7 = id 1272 x1, slot 8 = id 51 x40, slot 9 = id 1192 x50, slot 10 = id 1162 x1, slot 21 = id 1287 x1, slot 22 = id 1296 x1
+[17:08:06.522]   -> 0x87 equipment revision=ccfebb09 (local model cache refresh)
+[17:08:07.024] [UDP] #110 from ('127.0.0.1', 54180) len=4
+    0000  6d 8a 78 fc                                      m.x.
+[17:08:07.024]   client_seq=109 client_ack=138 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:07.530] [UDP] #111 from ('127.0.0.1', 54180) len=4
+    0000  6e 8b 78 fc                                      n.x.
+[17:08:07.531]   client_seq=110 client_ack=139 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:08.037] [UDP] #112 from ('127.0.0.1', 54180) len=4
+    0000  6f 8c 78 fc                                      o.x.
+[17:08:08.037]   client_seq=111 client_ack=140 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:08.542] [UDP] #113 from ('127.0.0.1', 54180) len=4
+    0000  70 8d 78 fc                                      p.x.
+[17:08:08.542]   client_seq=112 client_ack=141 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:09.047] [UDP] #114 from ('127.0.0.1', 54180) len=4
+    0000  71 8e 78 fc                                      q.x.
+[17:08:09.047]   client_seq=113 client_ack=142 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:09.554] [UDP] #115 from ('127.0.0.1', 54180) len=4
+    0000  72 8f 78 fc                                      r.x.
+[17:08:09.555]   client_seq=114 client_ack=143 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:10.061] [UDP] #116 from ('127.0.0.1', 54180) len=4
+    0000  73 90 78 fc                                      s.x.
+[17:08:10.061]   client_seq=115 client_ack=144 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:10.567] [UDP] #117 from ('127.0.0.1', 54180) len=4
+    0000  74 91 78 fc                                      t.x.
+[17:08:10.567]   client_seq=116 client_ack=145 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:11.067] [UDP] #118 from ('127.0.0.1', 54180) len=4
+    0000  75 92 78 fc                                      u.x.
+[17:08:11.067]   client_seq=117 client_ack=146 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:11.567] [UDP] #119 from ('127.0.0.1', 54180) len=4
+    0000  76 93 78 fc                                      v.x.
+[17:08:11.567]   client_seq=118 client_ack=147 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:12.073] [UDP] #120 from ('127.0.0.1', 54180) len=4
+    0000  77 94 78 fc                                      w.x.
+[17:08:12.073]   client_seq=119 client_ack=148 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:12.573] [UDP] #121 from ('127.0.0.1', 54180) len=4
+    0000  78 95 78 fc                                      x.x.
+[17:08:12.573]   client_seq=120 client_ack=149 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:13.079] [UDP] #122 from ('127.0.0.1', 54180) len=4
+    0000  79 96 78 fc                                      y.x.
+[17:08:13.079]   client_seq=121 client_ack=150 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:13.585] [UDP] #123 from ('127.0.0.1', 54180) len=4
+    0000  7a 97 78 fc                                      z.x.
+[17:08:13.585]   client_seq=122 client_ack=151 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:14.092] [UDP] #124 from ('127.0.0.1', 54180) len=4
+    0000  7b 98 78 fc                                      {.x.
+[17:08:14.092]   client_seq=123 client_ack=152 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:14.598] [UDP] #125 from ('127.0.0.1', 54180) len=4
+    0000  7c 99 78 fc                                      |.x.
+[17:08:14.598]   client_seq=124 client_ack=153 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:15.106] [UDP] #126 from ('127.0.0.1', 54180) len=18
+    0000  7d 9a 78 46 0b 00 50 01 01 00 00 00 64 01 00 00  }.xF..P.....d...
+    0010  00 00                                            ..
+[17:08:15.106]   client_seq=125 client_ack=154 bundled=False term=0x78 first_byte=0x46 payload_len=15
+[17:08:15.106]   ** client request after sign-in: first_byte=0x46 -- inspect this
+[17:08:15.612] [UDP] #127 from ('127.0.0.1', 54180) len=4
+    0000  7e 9b 78 fc                                      ~.x.
+[17:08:15.612]   client_seq=126 client_ack=155 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:16.114] [UDP] #128 from ('127.0.0.1', 54180) len=4
+    0000  7f 9c 78 fc                                      ..x.
+[17:08:16.114]   client_seq=127 client_ack=156 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:16.619] [UDP] #129 from ('127.0.0.1', 54180) len=4
+    0000  80 9d 78 fc                                      ..x.
+[17:08:16.619]   client_seq=128 client_ack=157 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:17.127] [UDP] #130 from ('127.0.0.1', 54180) len=4
+    0000  81 9e 78 fc                                      ..x.
+[17:08:17.128]   client_seq=129 client_ack=158 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:17.631] [UDP] #131 from ('127.0.0.1', 54180) len=4
+    0000  82 9f 78 fc                                      ..x.
+[17:08:17.631]   client_seq=130 client_ack=159 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:18.137] [UDP] #132 from ('127.0.0.1', 54180) len=4
+    0000  83 a0 78 fc                                      ..x.
+[17:08:18.138]   client_seq=131 client_ack=160 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:18.638] [UDP] #133 from ('127.0.0.1', 54180) len=4
+    0000  84 a1 78 fc                                      ..x.
+[17:08:18.638]   client_seq=132 client_ack=161 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:19.137] [UDP] #134 from ('127.0.0.1', 54180) len=4
+    0000  85 a2 78 fc                                      ..x.
+[17:08:19.138]   client_seq=133 client_ack=162 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:19.647] [UDP] #135 from ('127.0.0.1', 54180) len=4
+    0000  86 a3 78 fc                                      ..x.
+[17:08:19.647]   client_seq=134 client_ack=163 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:20.159] [UDP] #136 from ('127.0.0.1', 54180) len=4
+    0000  87 a4 78 fc                                      ..x.
+[17:08:20.159]   client_seq=135 client_ack=164 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:20.662] [UDP] #137 from ('127.0.0.1', 54180) len=4
+    0000  88 a5 78 fc                                      ..x.
+[17:08:20.662]   client_seq=136 client_ack=165 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:21.165] [UDP] #138 from ('127.0.0.1', 54180) len=4
+    0000  89 a6 78 fc                                      ..x.
+[17:08:21.165]   client_seq=137 client_ack=166 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:21.665] [UDP] #139 from ('127.0.0.1', 54180) len=35
+    0000  8a a7 78 45 0c 00 01 00 00 00 01 2f 03 00 00 24  ..xE......./...$
+    0010  05 64 00 01 00 00 00 01 00 00 00 03 00 00 00 04  .d..............
+    0020  00 00 00                                         ...
+[17:08:21.665]   client_seq=138 client_ack=167 bundled=False term=0x78 first_byte=0x45 payload_len=32
+[17:08:21.665]   ** client request after sign-in: first_byte=0x45 -- inspect this
+[17:08:21.665]   equipment request (profile 1): inst 815 id 1316 slot 100 -> 0 qty 1
+[17:08:21.666]   equipment now: slot 0 = id 1316 x1, slot 2 = id 31 x1, slot 4 = id 45 x1, slot 7 = id 1272 x1, slot 8 = id 51 x40, slot 9 = id 1192 x50, slot 10 = id 1162 x1, slot 21 = id 1287 x1, slot 22 = id 1296 x1
+[17:08:21.668]   -> 0x87 equipment revision=eba2129e (local model cache refresh)
+[17:08:22.175] [UDP] #140 from ('127.0.0.1', 54180) len=4
+    0000  8b a9 78 fc                                      ..x.
+[17:08:22.175]   client_seq=139 client_ack=169 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:22.675] [UDP] #141 from ('127.0.0.1', 54180) len=4
+    0000  8c aa 78 fc                                      ..x.
+[17:08:22.675]   client_seq=140 client_ack=170 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:23.175] [UDP] #142 from ('127.0.0.1', 54180) len=4
+    0000  8d ab 78 fc                                      ..x.
+[17:08:23.175]   client_seq=141 client_ack=171 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:23.675] [UDP] #143 from ('127.0.0.1', 54180) len=4
+    0000  8e ac 78 fc                                      ..x.
+[17:08:23.675]   client_seq=142 client_ack=172 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:24.175] [UDP] #144 from ('127.0.0.1', 54180) len=4
+    0000  8f ad 78 fc                                      ..x.
+[17:08:24.175]   client_seq=143 client_ack=173 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:24.675] [UDP] #145 from ('127.0.0.1', 54180) len=4
+    0000  90 ae 78 fc                                      ..x.
+[17:08:24.675]   client_seq=144 client_ack=174 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:25.175] [UDP] #146 from ('127.0.0.1', 54180) len=4
+    0000  91 af 78 fc                                      ..x.
+[17:08:25.175]   client_seq=145 client_ack=175 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:25.675] [UDP] #147 from ('127.0.0.1', 54180) len=4
+    0000  92 b0 78 fc                                      ..x.
+[17:08:25.675]   client_seq=146 client_ack=176 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:26.176] [UDP] #148 from ('127.0.0.1', 54180) len=4
+    0000  93 b1 78 fc                                      ..x.
+[17:08:26.177]   client_seq=147 client_ack=177 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:26.680] [UDP] #149 from ('127.0.0.1', 54180) len=4
+    0000  94 b2 78 fc                                      ..x.
+[17:08:26.680]   client_seq=148 client_ack=178 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:27.189] [UDP] #150 from ('127.0.0.1', 54180) len=4
+    0000  95 b3 78 fc                                      ..x.
+[17:08:27.189]   client_seq=149 client_ack=179 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:27.694] [UDP] #151 from ('127.0.0.1', 54180) len=4
+    0000  96 b4 78 fc                                      ..x.
+[17:08:27.694]   client_seq=150 client_ack=180 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:28.194] [UDP] #152 from ('127.0.0.1', 54180) len=4
+    0000  97 b5 78 fc                                      ..x.
+[17:08:28.195]   client_seq=151 client_ack=181 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:28.701] [UDP] #153 from ('127.0.0.1', 54180) len=4
+    0000  98 b6 78 fc                                      ..x.
+[17:08:28.701]   client_seq=152 client_ack=182 bundled=False term=0x78 first_byte=0xfc payload_len=1
+[17:08:29.283] [UDP] #154 from ('127.0.0.1', 54180) len=4
+    0000  99 b7 78 fc                                      ..x.
+[17:08:29.283]   client_seq=153 client_ack=183 bundled=False term=0x78 first_byte=0xfc payload_len=1
