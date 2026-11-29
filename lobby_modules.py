@@ -288,6 +288,19 @@ def load_match_maps():
 
 
 MATCH_MAPS = load_match_maps()
+def training_maps(catalog):
+    # IDs used by the client's singleplayer_match_maps.options dropdowns.
+    modes = {'br': 0, 'tdm': 1, 'ctp': 2, 'ah': 4, 'slr_vn': 6}
+    weathers = {'day': 1, 'rain': 2, 'evn': 3}
+    result = {}
+    for name, _ in catalog:
+        parts = name.split('_', 3)
+        if len(parts) == 4 and parts[1].isdigit() and parts[2] in weathers and parts[3] in modes:
+            result[int(parts[1]), modes[parts[3]], weathers[parts[2]]] = name
+    return result
+
+
+BOT_TRAINING_MAPS = training_maps(MATCH_MAPS)
 PROGRESS = struct.pack('<BBIII', 100, 0, 0, 0, 0)  # level 100, unlocked, xp, prev, next
 
 
@@ -753,6 +766,17 @@ def ensure_sidearm_ammo(equip):
             return
 
 
+def limit_pocket_counts(equip):
+    # The six character pockets advertised by rudnya.pocket_slots() have depth 2.
+    for slot in range(13, 19):
+        if slot in equip:
+            tid, count = equip[slot]
+            if count <= 0:
+                del equip[slot]
+            elif count > 2:
+                equip[slot] = (tid, 2)
+
+
 def apply_equip_entries(profile, entries):
     equip = PROFILE_EQUIP[profile]
     by_id = {it[1]: it for it in ITEMS}
@@ -764,6 +788,7 @@ def apply_equip_entries(profile, entries):
                 equip[to] = (tid, qty)
             else:
                 log('  equip request: dictionary id %d is not in the warehouse list, ignored' % tid)
+    limit_pocket_counts(equip)
     if any(frm in (7, 10) or to in (7, 10) for _, _, frm, to, _, _ in entries):
         ensure_sidearm_ammo(equip)
 # Diagnostic redirect only; NOT a game server or map-loading implementation.
@@ -1785,13 +1810,13 @@ class Lobby(asyncio.DatagramProtocol):
             st['match_creation'] = False
 
     # ===== [SOLO EDIT 3/6] Play in solo mode: the client runs the match itself =====
-    def _start_solo_match(self, addr, st, payload, tutorial=False, shooting_range=False):
+    def _start_solo_match(self, addr, st, payload, tutorial=False, shooting_range=False, training_map=None):
         if st['init'] < len(INIT):
             log('[SOLO] lobby init not complete; press Play again after the lobby loads')
             return
         tutorial_request = Path(__file__).with_name('next_solo_tutorial.flag')
-        tutorial = not shooting_range and (tutorial or tutorial_request.exists())
-        if not shooting_range and not tutorial and not self.solo_maps:
+        tutorial = not training_map and not shooting_range and (tutorial or tutorial_request.exists())
+        if not training_map and not shooting_range and not tutorial and not self.solo_maps:
             log('[SOLO] no maps available; nothing sent')
             return
         # [SOLO EDIT 7/7] a random map of the filtered list on every Play (was: a rotation that always began
@@ -1803,6 +1828,8 @@ class Lobby(asyncio.DatagramProtocol):
             map_name, bots = 'shooting_range', 0
         elif tutorial:
             map_name, bots = 'tutorial', len(TUTORIAL_ACTORS)
+        elif training_map:
+            map_name, bots = training_map, SOLO_BOTS
         else:
             map_name, bots = random.choice(self.solo_maps)[0], SOLO_BOTS
         name = st.get('login') or PLAYER_NAMES.get(addr[0], NAME)
@@ -1822,6 +1849,9 @@ class Lobby(asyncio.DatagramProtocol):
             packet = self._send(addr, st, part)
         if shooting_range:
             st['range_redirect_at'] = time.monotonic()
+        if training_map:
+            st['training_started_at'] = time.monotonic()
+            st['training_uid'] = payload[1]
         if tutorial:
             tutorial_request.unlink(missing_ok=True)
             st['tutorial_started_at'] = time.monotonic()
@@ -1849,8 +1879,19 @@ class Lobby(asyncio.DatagramProtocol):
             st['uid'] = (st['uid'] + 1) & 255
             log('[SKILLS] saved %d skills' % len(entries))
             return
+        if MATCH_WORLD_MODE == 'solo' and len(payload) == 12 and payload[0] == 0x5b and payload[2] == 1:
+            selection = struct.unpack_from('<IBI', payload, 3)
+            training_map = BOT_TRAINING_MAPS.get(selection)
+            if training_map is None:
+                log('[TRAINING] unknown map/mode/weather %r' % (selection,))
+            elif (payload[1] != st.get('training_uid') or
+                  time.monotonic() - st['training_started_at'] >= 5):
+                self._start_solo_match(addr, st, payload, training_map=training_map)
+            return
         tutorial_click = len(payload) == 3 and payload[0] == 0x5b and payload[2] == 2
         if MATCH_WORLD_MODE == 'solo' and (tutorial_click or payload[:1] == b'\x2f'):
+            if not tutorial_click and time.monotonic() - st.get('training_started_at', float('-inf')) < 5:
+                return
             # The UI can send a regular Play immediately after the tutorial click.
             if time.monotonic() - st.get('tutorial_started_at', float('-inf')) >= 5:
                 self._start_solo_match(addr, st, payload, tutorial=tutorial_click)
@@ -2008,6 +2049,10 @@ class Lobby(asyncio.DatagramProtocol):
                         (payload[0] == 0x5b and payload[2:4] == b'\x02\x2f')):
                     click = payload[9:] if payload[0] == 0x2f else payload[:3]
                     self._handle_request(addr, st, click)
+                elif bundled and MATCH_WORLD_MODE == 'solo' and len(payload) >= 12 and payload[0] == 0x5b and payload[2] == 1:
+                    self._handle_request(addr, st, payload[:12])
+                elif bundled and payload[:1] == b'\x2f' and len(payload) >= 21 and payload[9] == 0x5b and payload[11] == 1 and MATCH_WORLD_MODE == 'solo':
+                    self._handle_request(addr, st, payload[9:21])
                 elif bundled and payload[0] == 0x5b:
                     log('[RANGE] bundled request: capture only; no guessed splitting')
                 else:
@@ -2531,6 +2576,7 @@ if __name__ == '__main__':
         set_active_profile(1)
     if EQUIP_ON:
         for equipment in PROFILE_EQUIP.values():
+            limit_pocket_counts(equipment)
             ensure_sidearm_ammo(equipment)
         log('equipment (profile 1): ' + ', '.join('slot %d = id %d x%d' % (k, v[0], v[1]) for k, v in sorted(EQUIP.items())))
     log('warehouse (0x89): %d item(s): %s' % (len(ITEMS), ', '.join(
